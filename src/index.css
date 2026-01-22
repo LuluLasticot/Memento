@@ -134,3 +134,114 @@ h6 {
   background-color: #4a0404;
   color: #ffffff;
 }
+
+/* Marker Ping Animation for selected */
+@keyframes ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  75%,
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+/* Marker Float Animation */
+@keyframes marker-float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Marker Glow Pulse */
+@keyframes glow-pulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+  }
+
+  50% {
+    box-shadow: 0 0 20px currentColor, 0 0 40px currentColor;
+  }
+}
+
+/* Cluster Expand Animation */
+@keyframes cluster-breathe {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Tooltip Fade In */
+@keyframes tooltip-fade-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* Marker Hover Classes */
+.marker-container {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.marker-container:hover {
+  transform: scale(1.15);
+}
+
+.marker-icon {
+  transition: all 0.3s ease-out;
+}
+
+.marker-container:hover .marker-icon {
+  box-shadow: 0 0 20px var(--marker-color, #4a0404);
+}
+
+.marker-tooltip {
+  animation: tooltip-fade-in 0.2s ease-out forwards;
+}
+
+.cluster-marker {
+  animation: cluster-breathe 3s ease-in-out infinite;
+}
+
+.cluster-marker:hover {
+  animation: none;
+  transform: scale(1.1);
+}
+
+/* Spin animation for loading */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}

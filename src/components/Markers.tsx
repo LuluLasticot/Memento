@@ -26,6 +26,7 @@ const ClusterMarker = ({
         <Marker longitude={lng} latitude={lat} anchor="center">
             <div
                 onClick={onClick}
+                className="cluster-marker"
                 style={{
                     width: `${size}px`,
                     height: `${size}px`,
@@ -37,7 +38,7 @@ const ClusterMarker = ({
                     justifyContent: 'center',
                     cursor: 'pointer',
                     boxShadow: '0 4px 20px rgba(74, 4, 4, 0.5)',
-                    transition: 'all 0.2s'
+                    transition: 'transform 0.2s, box-shadow 0.2s'
                 }}
             >
                 <span style={{
@@ -170,7 +171,7 @@ export const Markers = () => {
                             selectEvent(event);
                         }}
                     >
-                        <div className="group relative cursor-pointer">
+                        <div className="marker-container relative cursor-pointer">
                             {isSelected && (
                                 <div
                                     style={{
@@ -184,7 +185,9 @@ export const Markers = () => {
                             )}
 
                             <div
+                                className="marker-icon"
                                 style={{
+                                    '--marker-color': category.color,
                                     position: 'relative',
                                     width: '40px',
                                     height: '40px',
@@ -192,15 +195,13 @@ export const Markers = () => {
                                     display: 'flex',
                                     alignItems: 'center',
                                     justifyContent: 'center',
-                                    transition: 'all 0.3s ease-out',
                                     background: isSelected ? category.color : 'rgba(10, 10, 10, 0.9)',
                                     border: isSelected ? `2px solid ${category.color}` : `2px solid ${category.color}40`,
                                     boxShadow: isSelected
                                         ? `0 0 30px ${category.color}80`
                                         : `0 4px 12px rgba(0, 0, 0, 0.5)`,
                                     transform: isSelected ? 'scale(1.1)' : 'scale(1)'
-                                }}
-                                className="group-hover:scale-105"
+                                } as React.CSSProperties}
                             >
                                 <Icon
                                     size={18}
@@ -220,7 +221,7 @@ export const Markers = () => {
                                         pointerEvents: 'none',
                                         transition: 'all 0.3s'
                                     }}
-                                    className="group-hover:opacity-100"
+                                    className="marker-tooltip"
                                 >
                                     <div
                                         style={{
