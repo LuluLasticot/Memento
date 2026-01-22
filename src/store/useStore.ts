@@ -12,12 +12,19 @@ export const INITIAL_VIEW = {
     bearing: 0
 };
 
+// Get min/max years from events
+const allEvents = eventsData as unknown as DarkEvent[];
+const eventYears = allEvents.map(e => new Date(e.date).getFullYear());
+const MIN_YEAR = Math.min(...eventYears);
+const MAX_YEAR = Math.max(...eventYears);
+
 interface AppState {
     events: DarkEvent[];
     selectedEvent: DarkEvent | null;
     isIntroComplete: boolean;
     shouldResetView: boolean;
     activeCategories: Set<EventCategory>;
+    timelineRange: [number, number];
 
     selectEvent: (event: DarkEvent | null) => void;
     setIntroComplete: (completed: boolean) => void;
@@ -25,17 +32,19 @@ interface AppState {
     clearResetFlag: () => void;
     toggleCategory: (categoryId: EventCategory) => void;
     setAllCategories: (active: boolean) => void;
+    setTimelineRange: (range: [number, number]) => void;
 }
 
 // Initialize with all categories active
 const allCategoryIds = new Set(CATEGORIES.map(c => c.id)) as Set<EventCategory>;
 
 export const useStore = create<AppState>((set) => ({
-    events: eventsData as unknown as DarkEvent[],
+    events: allEvents,
     selectedEvent: null,
     isIntroComplete: false,
     shouldResetView: false,
     activeCategories: allCategoryIds,
+    timelineRange: [MIN_YEAR, MAX_YEAR],
 
     selectEvent: (event) => set({ selectedEvent: event }),
     setIntroComplete: (completed) => set({ isIntroComplete: completed }),
@@ -57,10 +66,17 @@ export const useStore = create<AppState>((set) => ({
         activeCategories: active
             ? new Set(CATEGORIES.map(c => c.id)) as Set<EventCategory>
             : new Set()
-    })
+    }),
+
+    setTimelineRange: (range) => set({ timelineRange: range })
 }));
 
-// Selector for filtered events - use this outside of render
+// Selector for filtered events - includes timeline filtering
 export const selectFilteredEvents = (state: AppState): DarkEvent[] => {
-    return state.events.filter(e => state.activeCategories.has(e.category));
+    return state.events.filter(e => {
+        const year = new Date(e.date).getFullYear();
+        return state.activeCategories.has(e.category) &&
+            year >= state.timelineRange[0] &&
+            year <= state.timelineRange[1];
+    });
 };

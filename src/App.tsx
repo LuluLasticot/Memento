@@ -4,6 +4,7 @@ import { Interface } from './components/Interface';
 import { CategoryNav } from './components/CategoryNav';
 import { SearchBar } from './components/SearchBar';
 import { ControlButtons } from './components/ControlButtons';
+import { Timeline } from './components/Timeline';
 import { useStore } from './store/useStore';
 import { Search } from 'lucide-react';
 import gsap from 'gsap';
@@ -23,9 +24,16 @@ function App() {
     return () => window.removeEventListener('resize', checkMobile);
   }, []);
 
+  const timelineRange = useStore(state => state.timelineRange);
+
   const filteredCount = useMemo(() => {
-    return events.filter(e => activeCategories.has(e.category)).length;
-  }, [events, activeCategories]);
+    return events.filter(e => {
+      const year = new Date(e.date).getFullYear();
+      return activeCategories.has(e.category) &&
+        year >= timelineRange[0] &&
+        year <= timelineRange[1];
+    }).length;
+  }, [events, activeCategories, timelineRange]);
 
   const [introPhase, setIntroPhase] = useState<'quote' | 'title' | 'loading' | 'complete'>('quote');
   const [displayText, setDisplayText] = useState("");
@@ -183,6 +191,7 @@ function App() {
         <Interface />
         <CategoryNav />
         <ControlButtons />
+        <Timeline />
 
         {/* Header */}
         <header style={{

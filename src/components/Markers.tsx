@@ -87,10 +87,17 @@ export const Markers = () => {
         }
     }, [map, onMapMove]);
 
+    const timelineRange = useStore(state => state.timelineRange);
+
     // Filter events
     const filteredEvents = useMemo(() => {
-        return events.filter(e => activeCategories.has(e.category));
-    }, [events, activeCategories]);
+        return events.filter(e => {
+            const year = new Date(e.date).getFullYear();
+            return activeCategories.has(e.category) &&
+                year >= timelineRange[0] &&
+                year <= timelineRange[1];
+        });
+    }, [events, activeCategories, timelineRange]);
 
     // Create GeoJSON points
     const points = useMemo(() => {
