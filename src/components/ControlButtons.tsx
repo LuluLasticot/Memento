@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { useStore } from '../store/useStore';
 import { MapPin, Shuffle, Loader2 } from 'lucide-react';
 
@@ -8,15 +8,22 @@ export const ControlButtons = () => {
     const selectEvent = useStore(state => state.selectEvent);
     const [isLocating, setIsLocating] = useState(false);
     const [locationError, setLocationError] = useState<string | null>(null);
+    const [isMobile, setIsMobile] = useState(false);
+
+    useEffect(() => {
+        const checkMobile = () => setIsMobile(window.innerWidth < 640);
+        checkMobile();
+        window.addEventListener('resize', checkMobile);
+        return () => window.removeEventListener('resize', checkMobile);
+    }, []);
 
     const filteredEvents = useMemo(() => {
         return events.filter(e => activeCategories.has(e.category));
     }, [events, activeCategories]);
 
-    // Handle geolocation
     const handleNearMe = () => {
         if (!navigator.geolocation) {
-            setLocationError("Géolocalisation non supportée");
+            setLocationError("Géoloc. non supportée");
             return;
         }
 
@@ -26,13 +33,11 @@ export const ControlButtons = () => {
         navigator.geolocation.getCurrentPosition(
             (position) => {
                 const { latitude, longitude } = position.coords;
-
-                // Find nearest event using Haversine formula
                 let nearest = filteredEvents[0];
                 let minDistance = Infinity;
 
                 filteredEvents.forEach(event => {
-                    const R = 6371; // Earth radius in km
+                    const R = 6371;
                     const dLat = (event.coordinates.latitude - latitude) * Math.PI / 180;
                     const dLon = (event.coordinates.longitude - longitude) * Math.PI / 180;
                     const a =
@@ -61,7 +66,7 @@ export const ControlButtons = () => {
                         setLocationError("Position indisponible");
                         break;
                     default:
-                        setLocationError("Erreur de localisation");
+                        setLocationError("Erreur localisation");
                 }
                 setTimeout(() => setLocationError(null), 3000);
             },
@@ -69,18 +74,19 @@ export const ControlButtons = () => {
         );
     };
 
-    // Handle random selection
     const handleRandom = () => {
         if (filteredEvents.length === 0) return;
         const randomIndex = Math.floor(Math.random() * filteredEvents.length);
         selectEvent(filteredEvents[randomIndex]);
     };
 
-    const buttonStyle = {
-        width: '44px',
-        height: '44px',
-        borderRadius: '12px',
-        background: 'rgba(10, 10, 10, 0.8)',
+    const buttonSize = isMobile ? 38 : 44;
+
+    const buttonStyle: React.CSSProperties = {
+        width: `${buttonSize}px`,
+        height: `${buttonSize}px`,
+        borderRadius: isMobile ? '10px' : '12px',
+        background: 'rgba(10, 10, 10, 0.85)',
         backdropFilter: 'blur(12px)',
         border: '1px solid rgba(255, 255, 255, 0.1)',
         cursor: 'pointer',
@@ -94,15 +100,15 @@ export const ControlButtons = () => {
     return (
         <div style={{
             position: 'fixed',
-            right: '24px',
-            top: '50%',
-            transform: 'translateY(-50%)',
+            right: isMobile ? '12px' : '24px',
+            bottom: isMobile ? '80px' : 'auto',
+            top: isMobile ? 'auto' : '50%',
+            transform: isMobile ? 'none' : 'translateY(-50%)',
             zIndex: 40,
             display: 'flex',
             flexDirection: 'column',
-            gap: '12px'
+            gap: isMobile ? '8px' : '12px'
         }}>
-            {/* Near Me Button */}
             <button
                 onClick={handleNearMe}
                 disabled={isLocating}
@@ -111,49 +117,33 @@ export const ControlButtons = () => {
                     opacity: isLocating ? 0.7 : 1
                 }}
                 title="Lieu le plus proche"
-                onMouseEnter={(e) => {
-                    e.currentTarget.style.background = 'rgba(74, 4, 4, 0.5)';
-                    e.currentTarget.style.borderColor = 'rgba(74, 4, 4, 0.5)';
-                }}
-                onMouseLeave={(e) => {
-                    e.currentTarget.style.background = 'rgba(10, 10, 10, 0.8)';
-                    e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
-                }}
             >
                 {isLocating ? (
-                    <Loader2 size={18} className="animate-spin" />
+                    <Loader2 size={isMobile ? 16 : 18} className="animate-spin" />
                 ) : (
-                    <MapPin size={18} />
+                    <MapPin size={isMobile ? 16 : 18} />
                 )}
             </button>
 
-            {/* Random Button */}
             <button
                 onClick={handleRandom}
                 style={buttonStyle}
                 title="Découvrir au hasard"
-                onMouseEnter={(e) => {
-                    e.currentTarget.style.background = 'rgba(74, 4, 4, 0.5)';
-                    e.currentTarget.style.borderColor = 'rgba(74, 4, 4, 0.5)';
-                }}
-                onMouseLeave={(e) => {
-                    e.currentTarget.style.background = 'rgba(10, 10, 10, 0.8)';
-                    e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
-                }}
             >
-                <Shuffle size={18} />
+                <Shuffle size={isMobile ? 16 : 18} />
             </button>
 
-            {/* Error Toast */}
             {locationError && (
                 <div style={{
                     position: 'absolute',
-                    right: '56px',
-                    top: 0,
-                    padding: '8px 12px',
+                    right: isMobile ? 0 : '56px',
+                    bottom: isMobile ? '100%' : 'auto',
+                    top: isMobile ? 'auto' : 0,
+                    marginBottom: isMobile ? '8px' : 0,
+                    padding: '6px 10px',
                     background: 'rgba(185, 28, 28, 0.9)',
-                    borderRadius: '8px',
-                    fontSize: '11px',
+                    borderRadius: '6px',
+                    fontSize: '10px',
                     color: '#ffffff',
                     whiteSpace: 'nowrap'
                 }}>

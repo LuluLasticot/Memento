@@ -5,6 +5,7 @@ import { CategoryNav } from './components/CategoryNav';
 import { SearchBar } from './components/SearchBar';
 import { ControlButtons } from './components/ControlButtons';
 import { useStore } from './store/useStore';
+import { Search } from 'lucide-react';
 import gsap from 'gsap';
 
 function App() {
@@ -12,6 +13,15 @@ function App() {
   const setIntroComplete = useStore(state => state.setIntroComplete);
   const events = useStore(state => state.events);
   const activeCategories = useStore(state => state.activeCategories);
+  const [isMobile, setIsMobile] = useState(false);
+  const [showMobileSearch, setShowMobileSearch] = useState(false);
+
+  useEffect(() => {
+    const checkMobile = () => setIsMobile(window.innerWidth < 768);
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
 
   const filteredCount = useMemo(() => {
     return events.filter(e => activeCategories.has(e.category)).length;
@@ -94,10 +104,10 @@ function App() {
             <div style={{ position: 'absolute', bottom: '25%', left: 0, width: '100%', height: '1px', background: 'linear-gradient(to right, transparent, rgba(74,4,4,0.2), transparent)' }} />
           </div>
 
-          <div style={{ textAlign: 'center', maxWidth: '48rem', padding: '0 2rem', position: 'relative' }}>
+          <div style={{ textAlign: 'center', maxWidth: '48rem', padding: '0 1.5rem', position: 'relative' }}>
             {introPhase === 'quote' && (
               <p style={{
-                fontSize: 'clamp(1.25rem, 3vw, 1.875rem)',
+                fontSize: isMobile ? '1rem' : 'clamp(1.25rem, 3vw, 1.875rem)',
                 fontFamily: '"Playfair Display", Georgia, serif',
                 color: 'rgba(224, 224, 224, 0.9)',
                 lineHeight: 1.6,
@@ -111,15 +121,15 @@ function App() {
 
             {introPhase === 'title' && (
               <div style={{ animation: 'fadeIn 0.5s ease-out' }}>
-                <p style={{ fontSize: '14px', color: '#888888', fontWeight: 300, letterSpacing: '0.2em' }}>{author}</p>
-                <div style={{ width: '64px', height: '1px', background: '#4a0404', margin: '32px auto' }} />
+                <p style={{ fontSize: '12px', color: '#888888', fontWeight: 300, letterSpacing: '0.2em' }}>{author}</p>
+                <div style={{ width: '64px', height: '1px', background: '#4a0404', margin: '24px auto' }} />
               </div>
             )}
 
             {introPhase === 'loading' && (
               <div style={{ animation: 'fadeIn 0.5s ease-out' }}>
                 <h1 style={{
-                  fontSize: 'clamp(3rem, 8vw, 4.5rem)',
+                  fontSize: isMobile ? '2.5rem' : 'clamp(3rem, 8vw, 4.5rem)',
                   fontFamily: '"Playfair Display", Georgia, serif',
                   letterSpacing: '-0.02em',
                   color: '#e0e0e0'
@@ -127,20 +137,20 @@ function App() {
                   MEMENTO
                 </h1>
                 <p style={{
-                  fontSize: '12px',
+                  fontSize: isMobile ? '10px' : '12px',
                   color: 'rgba(136, 136, 136, 0.6)',
                   fontFamily: 'monospace',
-                  letterSpacing: '0.3em',
+                  letterSpacing: '0.2em',
                   textTransform: 'uppercase',
                   marginTop: '8px'
                 }}>
                   Archives de l'Histoire Sombre
                 </p>
                 <div style={{
-                  width: '192px',
+                  width: isMobile ? '140px' : '192px',
                   height: '2px',
                   background: '#1a1a1a',
-                  margin: '48px auto 0',
+                  margin: '32px auto 0',
                   borderRadius: '2px',
                   overflow: 'hidden'
                 }}>
@@ -155,11 +165,15 @@ function App() {
             )}
           </div>
 
-          {/* Corner Accents */}
-          <div style={{ position: 'absolute', top: '32px', left: '32px', width: '48px', height: '48px', borderLeft: '1px solid rgba(74,4,4,0.3)', borderTop: '1px solid rgba(74,4,4,0.3)' }} />
-          <div style={{ position: 'absolute', top: '32px', right: '32px', width: '48px', height: '48px', borderRight: '1px solid rgba(74,4,4,0.3)', borderTop: '1px solid rgba(74,4,4,0.3)' }} />
-          <div style={{ position: 'absolute', bottom: '32px', left: '32px', width: '48px', height: '48px', borderLeft: '1px solid rgba(74,4,4,0.3)', borderBottom: '1px solid rgba(74,4,4,0.3)' }} />
-          <div style={{ position: 'absolute', bottom: '32px', right: '32px', width: '48px', height: '48px', borderRight: '1px solid rgba(74,4,4,0.3)', borderBottom: '1px solid rgba(74,4,4,0.3)' }} />
+          {/* Corner Accents - Hidden on mobile */}
+          {!isMobile && (
+            <>
+              <div style={{ position: 'absolute', top: '32px', left: '32px', width: '48px', height: '48px', borderLeft: '1px solid rgba(74,4,4,0.3)', borderTop: '1px solid rgba(74,4,4,0.3)' }} />
+              <div style={{ position: 'absolute', top: '32px', right: '32px', width: '48px', height: '48px', borderRight: '1px solid rgba(74,4,4,0.3)', borderTop: '1px solid rgba(74,4,4,0.3)' }} />
+              <div style={{ position: 'absolute', bottom: '32px', left: '32px', width: '48px', height: '48px', borderLeft: '1px solid rgba(74,4,4,0.3)', borderBottom: '1px solid rgba(74,4,4,0.3)' }} />
+              <div style={{ position: 'absolute', bottom: '32px', right: '32px', width: '48px', height: '48px', borderRight: '1px solid rgba(74,4,4,0.3)', borderBottom: '1px solid rgba(74,4,4,0.3)' }} />
+            </>
+          )}
         </div>
       )}
 
@@ -178,13 +192,18 @@ function App() {
           right: 0,
           zIndex: 40,
           pointerEvents: 'none',
-          padding: '24px 32px'
+          padding: isMobile ? '12px 16px' : '24px 32px'
         }}>
-          <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '24px' }}>
+          <div style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: isMobile ? '12px' : '24px'
+          }}>
             {/* Logo */}
             <div style={{ pointerEvents: 'auto' }}>
               <h1 style={{
-                fontSize: 'clamp(1.5rem, 3vw, 1.875rem)',
+                fontSize: isMobile ? '1.25rem' : 'clamp(1.5rem, 3vw, 1.875rem)',
                 fontFamily: '"Playfair Display", Georgia, serif',
                 color: '#e0e0e0',
                 letterSpacing: '-0.02em',
@@ -192,46 +211,87 @@ function App() {
               }}>
                 MEMENTO
               </h1>
-              <p style={{
-                fontSize: '10px',
-                color: 'rgba(136, 136, 136, 0.5)',
-                fontFamily: 'monospace',
-                letterSpacing: '0.2em',
-                textTransform: 'uppercase',
-                marginTop: '4px'
-              }}>
-                Archives de l'Histoire Sombre
-              </p>
+              {!isMobile && (
+                <p style={{
+                  fontSize: '10px',
+                  color: 'rgba(136, 136, 136, 0.5)',
+                  fontFamily: 'monospace',
+                  letterSpacing: '0.15em',
+                  textTransform: 'uppercase',
+                  marginTop: '4px'
+                }}>
+                  Archives de l'Histoire Sombre
+                </p>
+              )}
             </div>
 
-            {/* Search Bar */}
-            <div style={{ pointerEvents: 'auto', flex: 1, maxWidth: '320px' }}>
-              <SearchBar />
-            </div>
+            {/* Search Bar - Desktop */}
+            {!isMobile && (
+              <div style={{ pointerEvents: 'auto', flex: 1, maxWidth: '320px' }}>
+                <SearchBar />
+              </div>
+            )}
 
-            {/* Stats Badge */}
-            <div style={{
-              pointerEvents: 'auto',
-              padding: '8px 16px',
-              background: 'rgba(10, 10, 10, 0.8)',
-              backdropFilter: 'blur(12px)',
-              border: '1px solid rgba(255, 255, 255, 0.1)',
-              borderRadius: '20px'
-            }}>
-              <p style={{
-                fontSize: '10px',
-                color: '#888888',
-                fontFamily: 'monospace',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '8px',
-                margin: 0
+            {/* Mobile Search Button & Stats */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              {isMobile && (
+                <button
+                  onClick={() => setShowMobileSearch(!showMobileSearch)}
+                  style={{
+                    pointerEvents: 'auto',
+                    width: '36px',
+                    height: '36px',
+                    borderRadius: '10px',
+                    background: 'rgba(10, 10, 10, 0.85)',
+                    backdropFilter: 'blur(12px)',
+                    border: '1px solid rgba(255, 255, 255, 0.1)',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: '#888888'
+                  }}
+                >
+                  <Search size={16} />
+                </button>
+              )}
+
+              {/* Stats Badge */}
+              <div style={{
+                pointerEvents: 'auto',
+                padding: isMobile ? '6px 12px' : '8px 16px',
+                background: 'rgba(10, 10, 10, 0.85)',
+                backdropFilter: 'blur(12px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)',
+                borderRadius: '20px'
               }}>
-                <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#4a0404', animation: 'pulse 2s infinite' }} />
-                <span style={{ color: '#e0e0e0' }}>{filteredCount}</span> lieux sombres
-              </p>
+                <p style={{
+                  fontSize: isMobile ? '9px' : '10px',
+                  color: '#888888',
+                  fontFamily: 'monospace',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  margin: 0
+                }}>
+                  <span style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4a0404' }} />
+                  <span style={{ color: '#e0e0e0' }}>{filteredCount}</span>
+                  {!isMobile && ' lieux'}
+                </p>
+              </div>
             </div>
           </div>
+
+          {/* Mobile Search Dropdown */}
+          {isMobile && showMobileSearch && (
+            <div style={{
+              marginTop: '12px',
+              pointerEvents: 'auto',
+              animation: 'fadeIn 0.2s ease-out'
+            }}>
+              <SearchBar />
+            </div>
+          )}
         </header>
 
         {/* Vignette */}
