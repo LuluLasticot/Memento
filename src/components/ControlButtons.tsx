@@ -10,6 +10,8 @@ export const ControlButtons = () => {
     const [locationError, setLocationError] = useState<string | null>(null);
     const [isMobile, setIsMobile] = useState(false);
 
+    const isNavExpanded = useStore(state => state.isNavExpanded);
+
     useEffect(() => {
         const checkMobile = () => setIsMobile(window.innerWidth < 640);
         checkMobile();
@@ -97,17 +99,21 @@ export const ControlButtons = () => {
         color: '#888888'
     };
 
+    // Calculate dynamic bottom position for mobile
+    const bottomPosition = isNavExpanded ? '180px' : '80px';
+
     return (
         <div style={{
             position: 'fixed',
             right: isMobile ? '12px' : '24px',
-            bottom: isMobile ? '80px' : 'auto',
+            bottom: isMobile ? bottomPosition : 'auto',
             top: isMobile ? 'auto' : '50%',
             transform: isMobile ? 'none' : 'translateY(-50%)',
             zIndex: 40,
             display: 'flex',
             flexDirection: 'column',
-            gap: isMobile ? '8px' : '12px'
+            gap: isMobile ? '8px' : '12px',
+            transition: 'bottom 0.3s cubic-bezier(0.16, 1, 0.3, 1)'
         }}>
             <button
                 onClick={handleNearMe}

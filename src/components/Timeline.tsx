@@ -10,6 +10,8 @@ export const Timeline = () => {
     const [isMobile, setIsMobile] = useState(false);
     const [isExpanded, setIsExpanded] = useState(false);
 
+    const isNavExpanded = useStore(state => state.isNavExpanded);
+
     useEffect(() => {
         const checkMobile = () => setIsMobile(window.innerWidth < 768);
         checkMobile();
@@ -56,13 +58,17 @@ export const Timeline = () => {
         { label: 'Récent', range: [2000, maxYear] as [number, number] }
     ];
 
+    // Calculate dynamic bottom position
+    const bottomPosition = isNavExpanded ? '180px' : '80px';
+
     if (isMobile && !isExpanded) {
         return (
             <div style={{
                 position: 'fixed',
                 left: '12px',
-                bottom: '80px',
-                zIndex: 40
+                bottom: bottomPosition,
+                zIndex: 40,
+                transition: 'bottom 0.3s cubic-bezier(0.16, 1, 0.3, 1)'
             }}>
                 <button
                     onClick={() => setIsExpanded(true)}
@@ -86,15 +92,24 @@ export const Timeline = () => {
         );
     }
 
+    // Expanded view on mobile also needs to move up or stay put?
+    // The expanded view is "fixed" but usually covers more space.
+    // If it's expanded, it takes its own space.
+    // But wait, the user said "remonter" (move up) the icons.
+    // The expanded timeline panel itself might need adjustment if overlapping.
+    // But currently on mobile, the expanded timeline is positioned at bottom: 80px.
+    // If Nav is expanded, this should also move up.
+
     return (
         <div style={{
             position: 'fixed',
             left: isMobile ? '12px' : '24px',
-            bottom: isMobile ? '80px' : 'auto',
+            bottom: isMobile ? bottomPosition : 'auto',
             top: isMobile ? 'auto' : '50%',
             transform: isMobile ? 'none' : 'translateY(-50%)',
             zIndex: 40,
-            width: isMobile ? 'calc(100% - 70px)' : '220px'
+            width: isMobile ? 'calc(100% - 70px)' : '220px',
+            transition: 'bottom 0.3s cubic-bezier(0.16, 1, 0.3, 1)'
         }}>
             <div style={{
                 background: 'rgba(10, 10, 10, 0.9)',

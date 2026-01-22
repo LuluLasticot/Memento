@@ -1,6 +1,5 @@
 // Category IDs
 export type EventCategory =
-    | 'faits-divers'
     | 'affaires-criminelles'
     | 'morts-celebres'
     | 'catastrophes'

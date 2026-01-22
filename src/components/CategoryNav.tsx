@@ -8,7 +8,11 @@ export const CategoryNav = () => {
     const activeCategories = useStore(state => state.activeCategories);
     const toggleCategory = useStore(state => state.toggleCategory);
     const setAllCategories = useStore(state => state.setAllCategories);
-    const [isExpanded, setIsExpanded] = useState(false);
+
+    // Use store state instead of local state for synchronizing animations
+    const isExpanded = useStore(state => state.isNavExpanded);
+    const setNavExpanded = useStore(state => state.setNavExpanded);
+
     const [isMobile, setIsMobile] = useState(false);
 
     useEffect(() => {
@@ -98,7 +102,7 @@ export const CategoryNav = () => {
                         </div>
 
                         <button
-                            onClick={() => setIsExpanded(!isExpanded)}
+                            onClick={() => setNavExpanded(!isExpanded)}
                             style={{
                                 padding: '6px',
                                 borderRadius: '6px',

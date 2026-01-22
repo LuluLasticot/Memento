@@ -1,5 +1,4 @@
 import {
-    Newspaper,
     Gavel,
     Crown,
     Flame,
@@ -20,13 +19,6 @@ export interface CategoryConfig {
 }
 
 export const CATEGORIES: CategoryConfig[] = [
-    {
-        id: 'faits-divers',
-        label: 'Faits Divers',
-        icon: Newspaper,
-        color: '#6B7280',
-        bgColor: 'rgba(107, 114, 128, 0.2)'
-    },
     {
         id: 'affaires-criminelles',
         label: 'Affaires Criminelles',
