@@ -1,0 +1,1562 @@
+[
+    {
+        "id": "fr-1",
+        "title": "Place de la Concorde - La Guillotine",
+        "date": "1793-01-21",
+        "coordinates": {
+            "latitude": 48.8656,
+            "longitude": 2.3212
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "Site de la guillotine pendant la Révolution française où Louis XVI et Marie-Antoinette furent exécutés.",
+        "funFact": "La place s'appelait d'abord Place Louis XV, puis Place de la Révolution.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Place_de_la_Concorde",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Execution_of_Louis_XVI.jpg/800px-Execution_of_Louis_XVI.jpg"
+    },
+    {
+        "id": "fr-2",
+        "title": "Les Catacombes de Paris",
+        "date": "1786-04-07",
+        "coordinates": {
+            "latitude": 48.8339,
+            "longitude": 2.3324
+        },
+        "locationName": "Paris",
+        "category": "lieux-hantes",
+        "summary": "Ossuaire souterrain contenant les restes de plus de six millions de personnes.",
+        "funFact": "Seule une petite partie est ouverte au public ; le vaste réseau est interdit d'exploration.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Catacombes_de_Paris",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Catacombes_de_Paris_-_Vue_d%27ensemble.jpg/800px-Catacombes_de_Paris_-_Vue_d%27ensemble.jpg"
+    },
+    {
+        "id": "fr-3",
+        "title": "Attentat du Bataclan",
+        "date": "2015-11-13",
+        "coordinates": {
+            "latitude": 48.8631,
+            "longitude": 2.3705
+        },
+        "locationName": "Paris",
+        "category": "terrorisme",
+        "summary": "Attaques terroristes coordonnées à Paris, la plus meurtrière au Bataclan lors d'un concert.",
+        "funFact": "Le bâtiment était à l'origine un café-concert de style chinoiserie construit en 1864.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_du_13_novembre_2015_en_France",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Bataclan_theater%2C_Paris_3_April_2009.jpg/800px-Bataclan_theater%2C_Paris_3_April_2009.jpg"
+    },
+    {
+        "id": "fr-4",
+        "title": "Massacre d'Oradour-sur-Glane",
+        "date": "1944-06-10",
+        "coordinates": {
+            "latitude": 45.9286,
+            "longitude": 1.0406
+        },
+        "locationName": "Oradour-sur-Glane",
+        "category": "histoire",
+        "summary": "Une compagnie SS détruisit le village et massacra 642 civils.",
+        "funFact": "Les ruines du village original sont conservées comme mémorial permanent.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_d%27Oradour-sur-Glane",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Oradour-sur-Glane-Streets-1275.jpg/800px-Oradour-sur-Glane-Streets-1275.jpg"
+    },
+    {
+        "id": "fr-5",
+        "title": "Mont Saint-Michel - Prison",
+        "date": "1793-01-01",
+        "coordinates": {
+            "latitude": 48.6360,
+            "longitude": -1.5115
+        },
+        "locationName": "Normandie",
+        "category": "lieux-hantes",
+        "summary": "Utilisé comme prison pendant l'Ancien Régime et la Révolution, surnommé 'la Bastille des mers'.",
+        "funFact": "Victor Hugo milita pour sa restauration en tant que trésor national plutôt que prison.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Saint-Michel",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Mont_St_Michel_3%2C_Brittany%2C_France_-_July_2011.jpg/800px-Mont_St_Michel_3%2C_Brittany%2C_France_-_July_2011.jpg"
+    },
+    {
+        "id": "fr-6",
+        "title": "Assassinat d'Henri IV",
+        "date": "1610-05-14",
+        "coordinates": {
+            "latitude": 48.8606,
+            "longitude": 2.3478
+        },
+        "locationName": "Paris",
+        "category": "affaires-criminelles",
+        "summary": "Le roi Henri IV fut assassiné ici par François Ravaillac alors qu'il était bloqué dans les embouteillages.",
+        "funFact": "Henri IV était surnommé le 'Bon Roi', rendant son assassinat d'autant plus choquant.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_IV",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Gaspar_Bouttats_-_Murder_of_King_Henri_IV.jpg/800px-Gaspar_Bouttats_-_Murder_of_King_Henri_IV.jpg"
+    },
+    {
+        "id": "fr-7",
+        "title": "La Bête du Gévaudan",
+        "date": "1764-06-30",
+        "coordinates": {
+            "latitude": 44.9,
+            "longitude": 3.4
+        },
+        "locationName": "Lozère",
+        "category": "mysteres",
+        "summary": "Animal mangeur d'hommes qui terrorisa l'ancienne province du Gévaudan, tuant plus de 100 personnes.",
+        "funFact": "Louis XV envoya des chasseurs de loups professionnels pour tuer la bête.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Bête_du_Gévaudan",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bête_du_Gévaudan.jpg/800px-Bête_du_Gévaudan.jpg"
+    },
+    {
+        "id": "fr-8",
+        "title": "Cimetière du Père-Lachaise",
+        "date": "1804-05-21",
+        "coordinates": {
+            "latitude": 48.8608,
+            "longitude": 2.3957
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "Premier cimetière-jardin de Paris, dernière demeure d'Oscar Wilde et Jim Morrison.",
+        "funFact": "La tombe d'Oscar Wilde est tant embrassée qu'elle a dû être protégée par du verre.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Cimetière_du_Père-Lachaise",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Oscar_Wilde_Grave.jpg/800px-Oscar_Wilde_Grave.jpg"
+    },
+    {
+        "id": "fr-9",
+        "title": "Crash du Vol 981",
+        "date": "1974-03-03",
+        "coordinates": {
+            "latitude": 49.1419,
+            "longitude": 2.6208
+        },
+        "locationName": "Forêt d'Ermenonville",
+        "category": "catastrophes",
+        "summary": "Le vol Turkish Airlines 981 s'écrasa à cause d'une défaillance de porte cargo, tuant les 346 passagers.",
+        "funFact": "C'était la catastrophe aérienne la plus meurtrière de l'histoire à l'époque.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_981_Turkish_Airlines",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Turkish_Airlines_Douglas_DC-10-10_TC-JAV.jpg/800px-Turkish_Airlines_Douglas_DC-10-10_TC-JAV.jpg"
+    },
+    {
+        "id": "fr-10",
+        "title": "Siège de Montségur",
+        "date": "1244-03-16",
+        "coordinates": {
+            "latitude": 42.8756,
+            "longitude": 1.8329
+        },
+        "locationName": "Ariège",
+        "category": "histoire",
+        "summary": "Plus de 200 Cathares furent brûlés vifs au pied du château après avoir refusé d'abjurer leur foi.",
+        "funFact": "Le champ s'appelle toujours le 'Prat dels Cremats' (Champ des Brûlés).",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Siège_de_Montségur",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Montsegur_Montagne.jpg/800px-Montsegur_Montagne.jpg"
+    },
+    {
+        "id": "fr-11",
+        "title": "L'Affaire Dreyfus",
+        "date": "1894-12-22",
+        "coordinates": {
+            "latitude": 48.8534,
+            "longitude": 2.3488
+        },
+        "locationName": "Paris",
+        "category": "affaires-criminelles",
+        "summary": "Scandale politique majeur : le capitaine Alfred Dreyfus fut injustement condamné pour espionnage.",
+        "funFact": "L'affaire divisa la France pendant 12 ans et donna naissance au terme 'intellectuel'.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alfred_Dreyfus_%281859-1935%29.jpg/800px-Alfred_Dreyfus_%281859-1935%29.jpg"
+    },
+    {
+        "id": "fr-12",
+        "title": "Incendie du Bazar de la Charité",
+        "date": "1897-05-04",
+        "coordinates": {
+            "latitude": 48.8656,
+            "longitude": 2.3077
+        },
+        "locationName": "Paris",
+        "category": "catastrophes",
+        "summary": "Un incendie lors d'un événement caritatif tua 126 personnes, principalement des femmes de la haute société.",
+        "funFact": "La duchesse d'Alençon, sœur de l'impératrice Sissi, périt dans les flammes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_Bazar_de_la_Charité",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Bazar_de_la_Charité.jpg/800px-Bazar_de_la_Charité.jpg"
+    },
+    {
+        "id": "fr-13",
+        "title": "Mort de Coluche",
+        "date": "1986-06-19",
+        "coordinates": {
+            "latitude": 43.6667,
+            "longitude": 6.8333
+        },
+        "locationName": "Opio",
+        "category": "morts-celebres",
+        "summary": "L'humoriste légendaire mourut dans un accident de moto près de Grasse.",
+        "funFact": "Il avait fondé les Restos du Cœur quelques mois avant sa mort.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Coluche",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Coluche.jpg/800px-Coluche.jpg"
+    },
+    {
+        "id": "fr-14",
+        "title": "L'Affaire Grégory",
+        "date": "1984-10-16",
+        "coordinates": {
+            "latitude": 48.1897,
+            "longitude": 6.8783
+        },
+        "locationName": "Lépanges-sur-Vologne",
+        "category": "mysteres",
+        "summary": "Le meurtre non résolu du petit Grégory Villemin, retrouvé noyé dans la Vologne.",
+        "funFact": "L'affaire a été rouverte plusieurs fois et continue de fasciner la France.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Grégory",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Vologne_Docelles.jpg/800px-Vologne_Docelles.jpg"
+    },
+    {
+        "id": "fr-15",
+        "title": "Naufrage de La Méduse",
+        "date": "1816-07-02",
+        "coordinates": {
+            "latitude": 19.9,
+            "longitude": -17.6
+        },
+        "locationName": "Mauritanie",
+        "category": "catastrophes",
+        "summary": "La frégate La Méduse s'échoua, laissant 147 personnes sur un radeau improvisé où le cannibalisme survint.",
+        "funFact": "Le tableau 'Le Radeau de La Méduse' de Géricault immortalisa cette tragédie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Radeau_de_La_Méduse",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/800px-JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+    },
+    {
+        "id": "fr-16",
+        "title": "Tuerie de Chevaline",
+        "date": "2012-09-05",
+        "coordinates": {
+            "latitude": 45.8167,
+            "longitude": 6.2833
+        },
+        "locationName": "Chevaline",
+        "category": "mysteres",
+        "summary": "Quatre personnes furent abattues dans une voiture près du lac d'Annecy. L'affaire reste non résolue.",
+        "funFact": "Un cycliste britannique survécut miraculeusement après avoir été laissé pour mort.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Tuerie_de_Chevaline",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Chevaline_01.jpg/800px-Chevaline_01.jpg"
+    },
+    {
+        "id": "fr-17",
+        "title": "Le Fantôme de l'Opéra",
+        "date": "1896-01-01",
+        "coordinates": {
+            "latitude": 48.8719,
+            "longitude": 2.3316
+        },
+        "locationName": "Paris",
+        "category": "lieux-hantes",
+        "summary": "L'Opéra Garnier inspira le célèbre roman. Un lac souterrain existe réellement sous le bâtiment.",
+        "funFact": "Des rumeurs persistantes parlent de présences étranges dans les sous-sols.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Fantôme_de_l%27Opéra",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Paris_Opera_full_frontal_architecture%2C_May_2009.jpg/800px-Paris_Opera_full_frontal_architecture%2C_May_2009.jpg"
+    },
+    {
+        "id": "fr-18",
+        "title": "Attentat de Nice",
+        "date": "2016-07-14",
+        "coordinates": {
+            "latitude": 43.6950,
+            "longitude": 7.2650
+        },
+        "locationName": "Nice",
+        "category": "terrorisme",
+        "summary": "Un camion fonça sur la foule pendant les festivités du 14 juillet, tuant 86 personnes.",
+        "funFact": "La Promenade des Anglais fut rebaptisée temporairement en hommage aux victimes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_14_juillet_2016_à_Nice",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Promenade_des_Anglais_à_Nice.jpg/800px-Promenade_des_Anglais_à_Nice.jpg"
+    },
+    {
+        "id": "fr-19",
+        "title": "Mort de Lady Diana",
+        "date": "1997-08-31",
+        "coordinates": {
+            "latitude": 48.8638,
+            "longitude": 2.3015
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "La princesse Diana mourut dans un accident de voiture dans le tunnel de l'Alma.",
+        "funFact": "La flamme de la Liberté au-dessus du tunnel est devenue un mémorial officieux.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Mort_de_Diana_Spencer",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flamme_de_la_Liberté_Paris.jpg/800px-Flamme_de_la_Liberté_Paris.jpg"
+    },
+    {
+        "id": "fr-20",
+        "title": "AZF Toulouse",
+        "date": "2001-09-21",
+        "coordinates": {
+            "latitude": 43.5697,
+            "longitude": 1.4267
+        },
+        "locationName": "Toulouse",
+        "category": "catastrophes",
+        "summary": "L'explosion de l'usine chimique AZF tua 31 personnes et en blessa 2 500.",
+        "funFact": "L'explosion fut ressentie à 80 km et enregistrée comme un séisme de magnitude 3.4.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Explosion_de_l%27usine_AZF_de_Toulouse",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Site_AZF_Toulouse.jpg/800px-Site_AZF_Toulouse.jpg"
+    },
+    {
+        "id": "fr-21",
+        "title": "Massacre de la Saint-Barthélemy",
+        "date": "1572-08-24",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "Massacre des protestants ordonné par Catherine de Médicis, faisant entre 10 000 et 30 000 morts.",
+        "funFact": "Le roi Charles IX aurait lui-même tiré sur les huguenots depuis une fenêtre du Louvre.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barthélemy"
+    },
+    {
+        "id": "fr-22",
+        "title": "Prison de la Bastille",
+        "date": "1789-07-14",
+        "coordinates": {
+            "latitude": 48.8533,
+            "longitude": 2.3692
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "Forteresse royale prise d'assaut lors de la Révolution, symbole de l'oppression monarchique.",
+        "funFact": "Seuls 7 prisonniers furent libérés lors de la prise, dont 4 faussaires.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille"
+    },
+    {
+        "id": "fr-23",
+        "title": "L'Affaire Landru",
+        "date": "1919-04-12",
+        "coordinates": {
+            "latitude": 48.9478,
+            "longitude": 1.8647
+        },
+        "locationName": "Gambais",
+        "category": "affaires-criminelles",
+        "summary": "Henri Désiré Landru séduisit et assassina 11 femmes, brûlant leurs corps dans sa cuisinière.",
+        "funFact": "Il tenait un carnet méticuleux de ses victimes avec leurs caractéristiques.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Henri_Désiré_Landru"
+    },
+    {
+        "id": "fr-24",
+        "title": "Rafle du Vel d'Hiv",
+        "date": "1942-07-16",
+        "coordinates": {
+            "latitude": 48.8544,
+            "longitude": 2.2869
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "Plus de 13 000 Juifs arrêtés par la police française et déportés vers les camps nazis.",
+        "funFact": "Le vélodrome était si bondé que les enfants devaient dormir sur la piste.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Rafle_du_Vélodrome_d%27Hiver"
+    },
+    {
+        "id": "fr-25",
+        "title": "Château de Gilles de Rais",
+        "date": "1440-10-26",
+        "coordinates": {
+            "latitude": 47.0981,
+            "longitude": -1.6158
+        },
+        "locationName": "Tiffauges",
+        "category": "affaires-criminelles",
+        "summary": "Le maréchal Gilles de Rais, compagnon de Jeanne d'Arc, tortura et tua plus de 140 enfants.",
+        "funFact": "Il inspira le personnage de Barbe-Bleue dans le conte de Perrault.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Gilles_de_Rais"
+    },
+    {
+        "id": "fr-26",
+        "title": "Noyades de Nantes",
+        "date": "1793-11-16",
+        "coordinates": {
+            "latitude": 47.2184,
+            "longitude": -1.5536
+        },
+        "locationName": "Nantes",
+        "category": "histoire",
+        "summary": "Jean-Baptiste Carrier organisa la noyade de milliers de Vendéens dans la Loire.",
+        "funFact": "On attachait hommes et femmes nus ensemble avant de les noyer, appelés 'mariages républicains'.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Noyades_de_Nantes"
+    },
+    {
+        "id": "fr-27",
+        "title": "L'Affaire Violette Nozière",
+        "date": "1933-08-21",
+        "coordinates": {
+            "latitude": 48.8380,
+            "longitude": 2.3850
+        },
+        "locationName": "Paris",
+        "category": "affaires-criminelles",
+        "summary": "À 18 ans, Violette empoisonna ses parents pour financer sa vie de plaisirs.",
+        "funFact": "Les surréalistes la défendirent comme symbole de la révolte contre la bourgeoisie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Violette_Nozière"
+    },
+    {
+        "id": "fr-28",
+        "title": "Catastrophe de Courrières",
+        "date": "1906-03-10",
+        "coordinates": {
+            "latitude": 50.4167,
+            "longitude": 2.8667
+        },
+        "locationName": "Courrières",
+        "category": "catastrophes",
+        "summary": "Explosion dans une mine de charbon tuant 1 099 mineurs, pire catastrophe minière d'Europe.",
+        "funFact": "13 survivants furent retrouvés après 20 jours passés dans les galeries.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Catastrophe_de_Courrières"
+    },
+    {
+        "id": "fr-29",
+        "title": "L'Affaire du Dahlia Noir Français",
+        "date": "1947-01-15",
+        "coordinates": {
+            "latitude": 48.8619,
+            "longitude": 2.3388
+        },
+        "locationName": "Paris",
+        "category": "mysteres",
+        "summary": "Le corps mutilé de Lucienne Delyle retrouvé dans des circonstances similaires au Dahlia Noir.",
+        "funFact": "L'affaire ne fut jamais résolue et reste l'un des grands mystères parisiens.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaires_criminelles_non_résolues_en_France"
+    },
+    {
+        "id": "fr-30",
+        "title": "Exécution de Ravaillac",
+        "date": "1610-05-27",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "L'assassin d'Henri IV fut écartelé en place de Grève après d'atroces tortures.",
+        "funFact": "La foule arracha des morceaux de son corps encore vivant.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/François_Ravaillac"
+    },
+    {
+        "id": "fr-31",
+        "title": "Affaire Dominici",
+        "date": "1952-08-05",
+        "coordinates": {
+            "latitude": 44.0333,
+            "longitude": 5.8333
+        },
+        "locationName": "Lurs",
+        "category": "mysteres",
+        "summary": "Triple meurtre d'une famille britannique dont les circonstances restent controversées.",
+        "funFact": "Gaston Dominici, condamné puis gracié, clama toujours son innocence.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Dominici"
+    },
+    {
+        "id": "fr-32",
+        "title": "Massacre de Tulle",
+        "date": "1944-06-09",
+        "coordinates": {
+            "latitude": 45.2686,
+            "longitude": 1.7700
+        },
+        "locationName": "Tulle",
+        "category": "histoire",
+        "summary": "99 civils pendus aux balcons de la ville par la division Das Reich.",
+        "funFact": "Les corps restèrent exposés pendant des heures pour terroriser la population.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Tulle"
+    },
+    {
+        "id": "fr-33",
+        "title": "L'Affaire Seznec",
+        "date": "1923-05-25",
+        "coordinates": {
+            "latitude": 48.3833,
+            "longitude": -4.4500
+        },
+        "locationName": "Morlaix",
+        "category": "mysteres",
+        "summary": "Guillaume Seznec condamné pour un meurtre sans corps, l'erreur judiciaire du siècle.",
+        "funFact": "Le corps de Pierre Quéméneur n'a jamais été retrouvé.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Seznec"
+    },
+    {
+        "id": "fr-34",
+        "title": "Incendie du 5-7",
+        "date": "1970-11-01",
+        "coordinates": {
+            "latitude": 45.7833,
+            "longitude": 4.8667
+        },
+        "locationName": "Saint-Laurent-du-Pont",
+        "category": "catastrophes",
+        "summary": "Incendie d'une discothèque tuant 146 jeunes piégés par les issues de secours bloquées.",
+        "funFact": "Les portes s'ouvraient vers l'intérieur, empêchant toute évacuation.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_5-7"
+    },
+    {
+        "id": "fr-35",
+        "title": "Les Tueurs de l'Oise",
+        "date": "1979-06-01",
+        "coordinates": {
+            "latitude": 49.4178,
+            "longitude": 2.8264
+        },
+        "locationName": "Compiègne",
+        "category": "affaires-criminelles",
+        "summary": "Michel Fourniret et son épouse enlevèrent et tuèrent plusieurs jeunes filles.",
+        "funFact": "Fourniret se faisait appeler 'L'Ogre des Ardennes'.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Michel_Fourniret"
+    },
+    {
+        "id": "fr-36",
+        "title": "Château de Hautefort - La Dame Blanche",
+        "date": "1650-01-01",
+        "coordinates": {
+            "latitude": 45.2597,
+            "longitude": 1.1500
+        },
+        "locationName": "Hautefort",
+        "category": "lieux-hantes",
+        "summary": "Le fantôme de Marie de Hautefort hanterait les couloirs du château.",
+        "funFact": "Des gardiens rapportent des apparitions vêtues de blanc dans les jardins.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Château_de_Hautefort"
+    },
+    {
+        "id": "fr-37",
+        "title": "Affaire Troppmann",
+        "date": "1869-09-19",
+        "coordinates": {
+            "latitude": 48.9333,
+            "longitude": 2.4500
+        },
+        "locationName": "Pantin",
+        "category": "affaires-criminelles",
+        "summary": "Jean-Baptiste Troppmann massacra toute une famille de 8 personnes pour voler leur fortune.",
+        "funFact": "Son exécution attira 40 000 spectateurs dont Tourgueniev et Dumas fils.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Troppmann"
+    },
+    {
+        "id": "fr-38",
+        "title": "La Commune de Paris - Mur des Fédérés",
+        "date": "1871-05-28",
+        "coordinates": {
+            "latitude": 48.8614,
+            "longitude": 2.3986
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "147 communards furent fusillés contre ce mur du Père-Lachaise lors de la Semaine sanglante.",
+        "funFact": "Entre 6 000 et 20 000 personnes périrent pendant la répression.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Mur_des_Fédérés"
+    },
+    {
+        "id": "fr-39",
+        "title": "Château de Brissac",
+        "date": "1700-01-01",
+        "coordinates": {
+            "latitude": 47.3542,
+            "longitude": -0.4494
+        },
+        "locationName": "Brissac-Quincé",
+        "category": "lieux-hantes",
+        "summary": "Le fantôme de la Dame Verte, Charlotte de Brézé assassinée par son mari jaloux.",
+        "funFact": "Elle aurait été tuée alors qu'elle était avec son amant.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Château_de_Brissac"
+    },
+    {
+        "id": "fr-40",
+        "title": "Procès des Templiers",
+        "date": "1314-03-18",
+        "coordinates": {
+            "latitude": 48.8556,
+            "longitude": 2.3414
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "Jacques de Molay, dernier Grand Maître, brûlé vif sur l'île de la Cité.",
+        "funFact": "Il maudit Philippe le Bel et le pape, tous deux morts dans l'année.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Jacques_de_Molay"
+    },
+    {
+        "id": "fr-41",
+        "title": "Château de Combourg",
+        "date": "1800-01-01",
+        "coordinates": {
+            "latitude": 48.4128,
+            "longitude": -1.7483
+        },
+        "locationName": "Combourg",
+        "category": "lieux-hantes",
+        "summary": "Le fantôme du comte de Combourg et son chat noir hanteraient la tour.",
+        "funFact": "Chateaubriand y passa son enfance et en garda des souvenirs terrifiants.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Château_de_Combourg"
+    },
+    {
+        "id": "fr-42",
+        "title": "Affaire Petiot",
+        "date": "1944-03-11",
+        "coordinates": {
+            "latitude": 48.8700,
+            "longitude": 2.3100
+        },
+        "locationName": "Paris",
+        "category": "affaires-criminelles",
+        "summary": "Le docteur Petiot assassina au moins 27 personnes dans son hôtel particulier.",
+        "funFact": "Il prétendait faire passer des Juifs en Argentine mais les tuait pour les voler.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Marcel_Petiot"
+    },
+    {
+        "id": "fr-43",
+        "title": "Massacre d'Ascq",
+        "date": "1944-04-01",
+        "coordinates": {
+            "latitude": 50.6167,
+            "longitude": 3.1500
+        },
+        "locationName": "Villeneuve-d'Ascq",
+        "category": "histoire",
+        "summary": "86 civils exécutés par les SS en représailles d'un sabotage.",
+        "funFact": "Les victimes furent choisies au hasard parmi les habitants.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_d%27Ascq"
+    },
+    {
+        "id": "fr-44",
+        "title": "Rupture du barrage de Malpasset",
+        "date": "1959-12-02",
+        "coordinates": {
+            "latitude": 43.4833,
+            "longitude": 6.7500
+        },
+        "locationName": "Fréjus",
+        "category": "catastrophes",
+        "summary": "La rupture du barrage provoqua une vague de 40 mètres tuant 423 personnes.",
+        "funFact": "La vague mit seulement 20 minutes pour atteindre la mer.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Barrage_de_Malpasset"
+    },
+    {
+        "id": "fr-45",
+        "title": "Château de Châteaubriant",
+        "date": "1941-10-22",
+        "coordinates": {
+            "latitude": 47.7167,
+            "longitude": -1.3833
+        },
+        "locationName": "Châteaubriant",
+        "category": "histoire",
+        "summary": "27 otages fusillés par les nazis, dont le jeune Guy Môquet.",
+        "funFact": "Guy Môquet n'avait que 17 ans et laissa une lettre poignante à sa famille.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Guy_Môquet"
+    },
+    {
+        "id": "fr-46",
+        "title": "Affaire Stavisky",
+        "date": "1934-01-08",
+        "coordinates": {
+            "latitude": 45.8992,
+            "longitude": 6.1289
+        },
+        "locationName": "Chamonix",
+        "category": "mysteres",
+        "summary": "L'escroc Alexandre Stavisky retrouvé mort dans des circonstances suspectes.",
+        "funFact": "L'affaire provoqua une crise politique et les émeutes du 6 février 1934.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Stavisky"
+    },
+    {
+        "id": "fr-47",
+        "title": "Massacre de Maillé",
+        "date": "1944-08-25",
+        "coordinates": {
+            "latitude": 47.0333,
+            "longitude": 0.8833
+        },
+        "locationName": "Maillé",
+        "category": "histoire",
+        "summary": "124 civils massacrés par les Allemands, village martyr oublié.",
+        "funFact": "Le massacre eut lieu le même jour que la Libération de Paris.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Maillé"
+    },
+    {
+        "id": "fr-48",
+        "title": "L'Affaire Paulin",
+        "date": "1987-11-01",
+        "coordinates": {
+            "latitude": 48.8700,
+            "longitude": 2.3500
+        },
+        "locationName": "Paris",
+        "category": "affaires-criminelles",
+        "summary": "Thierry Paulin, tueur en série, assassina 21 femmes âgées à Paris.",
+        "funFact": "Il menait une double vie entre meurtres et soirées dans les clubs parisiens.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Thierry_Paulin"
+    },
+    {
+        "id": "fr-49",
+        "title": "Crash du Mont Sainte-Odile",
+        "date": "1992-01-20",
+        "coordinates": {
+            "latitude": 48.4386,
+            "longitude": 7.4033
+        },
+        "locationName": "Barr",
+        "category": "catastrophes",
+        "summary": "Un Airbus A320 s'écrasa contre la montagne, tuant 87 des 96 personnes à bord.",
+        "funFact": "L'enquête révéla une confusion entre mode de descente automatique.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_148_Air_Inter"
+    },
+    {
+        "id": "fr-50",
+        "title": "Fort de Douaumont",
+        "date": "1916-02-25",
+        "coordinates": {
+            "latitude": 49.2167,
+            "longitude": 5.4333
+        },
+        "locationName": "Verdun",
+        "category": "histoire",
+        "summary": "Symbole de la bataille de Verdun, 300 000 soldats y périrent.",
+        "funFact": "L'ossuaire contient les restes de 130 000 soldats non identifiés.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Fort_de_Douaumont"
+    },
+    {
+        "id": "be-1",
+        "title": "Affaire Dutroux",
+        "date": "1996-08-15",
+        "coordinates": {
+            "latitude": 50.4542,
+            "longitude": 4.1658
+        },
+        "locationName": "Charleroi",
+        "category": "affaires-criminelles",
+        "summary": "Marc Dutroux kidnappa et séquestra plusieurs jeunes filles, provoquant un traumatisme national.",
+        "funFact": "L'affaire révéla de graves dysfonctionnements de la justice belge.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Dutroux"
+    },
+    {
+        "id": "be-2",
+        "title": "Catastrophe du Bois du Cazier",
+        "date": "1956-08-08",
+        "coordinates": {
+            "latitude": 50.4000,
+            "longitude": 4.4333
+        },
+        "locationName": "Marcinelle",
+        "category": "catastrophes",
+        "summary": "Incendie dans une mine de charbon tuant 262 mineurs, dont 136 Italiens.",
+        "funFact": "Cette tragédie mit fin à l'immigration massive de mineurs italiens.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Catastrophe_de_Marcinelle"
+    },
+    {
+        "id": "be-3",
+        "title": "Tueries du Brabant",
+        "date": "1985-11-09",
+        "coordinates": {
+            "latitude": 50.8503,
+            "longitude": 4.3517
+        },
+        "locationName": "Bruxelles",
+        "category": "mysteres",
+        "summary": "Série de braquages meurtriers entre 1982 et 1985, 28 morts, jamais élucidée.",
+        "funFact": "Les tueurs semblaient plus intéressés par le meurtre que par le butin.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Tueries_du_Brabant"
+    },
+    {
+        "id": "be-4",
+        "title": "Massacre de Vinkt",
+        "date": "1940-05-27",
+        "coordinates": {
+            "latitude": 51.0167,
+            "longitude": 3.5833
+        },
+        "locationName": "Vinkt",
+        "category": "histoire",
+        "summary": "86 civils belges massacrés par les troupes allemandes pendant l'invasion.",
+        "funFact": "Les Allemands prétendirent que des civils avaient tiré sur eux.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Vinkt"
+    },
+    {
+        "id": "be-5",
+        "title": "Incendie de l'Innovation",
+        "date": "1967-05-22",
+        "coordinates": {
+            "latitude": 50.8467,
+            "longitude": 4.3525
+        },
+        "locationName": "Bruxelles",
+        "category": "catastrophes",
+        "summary": "Incendie du grand magasin tuant 323 personnes, plus meurtrier incendie de Belgique.",
+        "funFact": "L'origine de l'incendie reste officiellement indéterminée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_de_l%27Innovation"
+    },
+    {
+        "id": "be-6",
+        "title": "Catastrophe du stade du Heysel",
+        "date": "1985-05-29",
+        "coordinates": {
+            "latitude": 50.8958,
+            "longitude": 4.3356
+        },
+        "locationName": "Bruxelles",
+        "category": "catastrophes",
+        "summary": "Bousculade mortelle lors de la finale Liverpool-Juventus, 39 morts.",
+        "funFact": "Les clubs anglais furent bannis des compétitions européennes pendant 5 ans.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Tragédie_du_Heysel"
+    },
+    {
+        "id": "be-7",
+        "title": "Affaire Lumumba",
+        "date": "1961-01-17",
+        "coordinates": {
+            "latitude": 50.8503,
+            "longitude": 4.3517
+        },
+        "locationName": "Élisabethville",
+        "category": "histoire",
+        "summary": "Patrice Lumumba, premier ministre du Congo, assassiné avec complicité belge.",
+        "funFact": "Son corps fut dissous dans l'acide, seule une dent fut conservée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Patrice_Lumumba"
+    },
+    {
+        "id": "be-8",
+        "title": "Château de Bouillon",
+        "date": "1200-01-01",
+        "coordinates": {
+            "latitude": 49.7942,
+            "longitude": 5.0667
+        },
+        "locationName": "Bouillon",
+        "category": "lieux-hantes",
+        "summary": "Forteresse médiévale où erreraient les fantômes des prisonniers torturés.",
+        "funFact": "Godefroy de Bouillon y vécut avant de partir pour la première croisade.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Château_de_Bouillon"
+    },
+    {
+        "id": "be-9",
+        "title": "Attentats de Bruxelles",
+        "date": "2016-03-22",
+        "coordinates": {
+            "latitude": 50.9014,
+            "longitude": 4.4844
+        },
+        "locationName": "Zaventem",
+        "category": "terrorisme",
+        "summary": "Attaques coordonnées à l'aéroport et dans le métro, 32 morts.",
+        "funFact": "Les kamikazes faisaient partie de la même cellule que les attentats de Paris.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_du_22_mars_2016_à_Bruxelles"
+    },
+    {
+        "id": "be-10",
+        "title": "Affaire Kim De Gelder",
+        "date": "2009-01-23",
+        "coordinates": {
+            "latitude": 51.1586,
+            "longitude": 3.8022
+        },
+        "locationName": "Termonde",
+        "category": "affaires-criminelles",
+        "summary": "Attaque d'une crèche faisant 3 morts dont 2 bébés, par un homme déguisé en Joker.",
+        "funFact": "L'affaire relança le débat sur la responsabilité pénale des malades mentaux.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Kim_De_Gelder"
+    },
+    {
+        "id": "ch-1",
+        "title": "Massacre de Naters",
+        "date": "1799-05-28",
+        "coordinates": {
+            "latitude": 46.3278,
+            "longitude": 7.9883
+        },
+        "locationName": "Naters",
+        "category": "histoire",
+        "summary": "Les troupes françaises massacrèrent des villageois valaisans révoltés.",
+        "funFact": "Le Valais résista farouchement à l'occupation napoléonienne.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Histoire_du_Valais"
+    },
+    {
+        "id": "ch-2",
+        "title": "Affaire Fritzl suisse - Amstetten",
+        "date": "1984-08-28",
+        "coordinates": {
+            "latitude": 47.3769,
+            "longitude": 8.5417
+        },
+        "locationName": "Zurich",
+        "category": "affaires-criminelles",
+        "summary": "Plusieurs cas de séquestration similaires découverts dans la région.",
+        "funFact": "Ces affaires révélèrent les angles morts de la société suisse.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaires_criminelles_en_Suisse"
+    },
+    {
+        "id": "ch-3",
+        "title": "Massacre de l'Ordre du Temple Solaire",
+        "date": "1994-10-05",
+        "coordinates": {
+            "latitude": 46.2000,
+            "longitude": 7.0833
+        },
+        "locationName": "Cheiry",
+        "category": "affaires-criminelles",
+        "summary": "Suicide collectif et meurtres de 48 membres de la secte en Suisse.",
+        "funFact": "D'autres suicides suivirent au Québec et en France.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Ordre_du_Temple_solaire"
+    },
+    {
+        "id": "ch-4",
+        "title": "Catastrophe du Cervin",
+        "date": "1865-07-14",
+        "coordinates": {
+            "latitude": 45.9764,
+            "longitude": 7.6586
+        },
+        "locationName": "Zermatt",
+        "category": "catastrophes",
+        "summary": "Première ascension du Cervin, 4 alpinistes périrent lors de la descente.",
+        "funFact": "Edward Whymper survécut grâce à la rupture de la corde.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Cervin"
+    },
+    {
+        "id": "ch-5",
+        "title": "Fusillade de Zoug",
+        "date": "2001-09-27",
+        "coordinates": {
+            "latitude": 47.1667,
+            "longitude": 8.5167
+        },
+        "locationName": "Zoug",
+        "category": "affaires-criminelles",
+        "summary": "Un homme armé tua 14 personnes au parlement cantonal avant de se suicider.",
+        "funFact": "C'est la pire fusillade de l'histoire suisse moderne.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Fusillade_de_Zoug"
+    },
+    {
+        "id": "ch-6",
+        "title": "Château de Chillon - Cachots",
+        "date": "1530-01-01",
+        "coordinates": {
+            "latitude": 46.4142,
+            "longitude": 6.9275
+        },
+        "locationName": "Veytaux",
+        "category": "lieux-hantes",
+        "summary": "François Bonivard fut emprisonné 6 ans dans les cachots du château.",
+        "funFact": "Lord Byron immortalisa son histoire dans 'Le Prisonnier de Chillon'.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Château_de_Chillon"
+    },
+    {
+        "id": "ch-7",
+        "title": "Avalanche de Galtür",
+        "date": "1999-02-23",
+        "coordinates": {
+            "latitude": 46.9667,
+            "longitude": 10.1833
+        },
+        "locationName": "Galtür",
+        "category": "catastrophes",
+        "summary": "Avalanche meurtrière tuant 31 personnes dans la station autrichienne frontalière.",
+        "funFact": "L'armée suisse participa aux secours transfrontaliers.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Avalanche_de_Galtür"
+    },
+    {
+        "id": "ch-8",
+        "title": "Incendie du tunnel du Mont-Blanc",
+        "date": "1999-03-24",
+        "coordinates": {
+            "latitude": 45.8442,
+            "longitude": 6.8650
+        },
+        "locationName": "Chamonix",
+        "category": "catastrophes",
+        "summary": "Incendie dans le tunnel faisant 39 morts, feu incontrôlable pendant 53 heures.",
+        "funFact": "La température atteignit 1000°C au cœur de l'incendie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_tunnel_du_Mont-Blanc"
+    },
+    {
+        "id": "ch-9",
+        "title": "Affaire Bentley",
+        "date": "1998-07-01",
+        "coordinates": {
+            "latitude": 46.5197,
+            "longitude": 6.6323
+        },
+        "locationName": "Lausanne",
+        "category": "mysteres",
+        "summary": "Disparition mystérieuse d'une famille britannique dans les Alpes suisses.",
+        "funFact": "Plusieurs théories circulent mais le mystère reste entier.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Disparitions_en_Suisse"
+    },
+    {
+        "id": "ch-10",
+        "title": "Massacre de Payerne",
+        "date": "1942-04-16",
+        "coordinates": {
+            "latitude": 46.8206,
+            "longitude": 6.9369
+        },
+        "locationName": "Payerne",
+        "category": "histoire",
+        "summary": "Arthur Bloch, marchand de bétail juif, assassiné par des nazis suisses.",
+        "funFact": "L'affaire illustra l'existence de mouvements pronazis en Suisse.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Affaire_Bloch"
+    },
+    {
+        "id": "int-1",
+        "title": "Mort de Daniel Balavoine",
+        "date": "1986-01-14",
+        "coordinates": {
+            "latitude": 14.7167,
+            "longitude": -0.4833
+        },
+        "locationName": "Mali",
+        "category": "morts-celebres",
+        "summary": "Le chanteur Daniel Balavoine périt dans un crash d'hélicoptère pendant le Paris-Dakar.",
+        "funFact": "Il transportait du matériel humanitaire pour des villages africains.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Daniel_Balavoine"
+    },
+    {
+        "id": "int-2",
+        "title": "Mort de Thierry Sabine",
+        "date": "1986-01-14",
+        "coordinates": {
+            "latitude": 14.7167,
+            "longitude": -0.4833
+        },
+        "locationName": "Mali",
+        "category": "morts-celebres",
+        "summary": "Le créateur du Paris-Dakar mourut dans le même accident que Balavoine.",
+        "funFact": "L'hélicoptère s'écrasa pendant une tempête de sable.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Thierry_Sabine"
+    },
+    {
+        "id": "int-3",
+        "title": "Assassinat de Jean de Broglie",
+        "date": "1976-12-24",
+        "coordinates": {
+            "latitude": 48.8738,
+            "longitude": 2.2950
+        },
+        "locationName": "Paris",
+        "category": "affaires-criminelles",
+        "summary": "L'ancien ministre fut abattu devant son domicile dans des circonstances troubles.",
+        "funFact": "L'affaire impliqua des barbouzes et resta longtemps non élucidée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Jean_de_Broglie"
+    },
+    {
+        "id": "int-4",
+        "title": "Crash du Concorde",
+        "date": "2000-07-25",
+        "coordinates": {
+            "latitude": 49.0128,
+            "longitude": 2.5419
+        },
+        "locationName": "Gonesse",
+        "category": "catastrophes",
+        "summary": "Le Concorde d'Air France s'écrasa peu après le décollage, tuant 113 personnes.",
+        "funFact": "Une lamelle métallique sur la piste causa l'éclatement d'un pneu.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_4590_Air_France"
+    },
+    {
+        "id": "int-5",
+        "title": "Mort d'Albert Camus",
+        "date": "1960-01-04",
+        "coordinates": {
+            "latitude": 48.2833,
+            "longitude": 3.5167
+        },
+        "locationName": "Villeblevin",
+        "category": "morts-celebres",
+        "summary": "L'écrivain Nobel mourut dans un accident de voiture, un billet de train non utilisé en poche.",
+        "funFact": "Camus avait déclaré que mourir en voiture était absurde.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+        "id": "int-6",
+        "title": "Attentat de Karachi",
+        "date": "2002-05-08",
+        "coordinates": {
+            "latitude": 24.8607,
+            "longitude": 67.0011
+        },
+        "locationName": "Karachi",
+        "category": "terrorisme",
+        "summary": "Attentat contre un bus de la DCN tuant 14 personnes dont 11 Français.",
+        "funFact": "L'affaire révéla un possible scandale de rétrocommissions.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_de_Karachi"
+    },
+    {
+        "id": "int-7",
+        "title": "Assassinat des moines de Tibhirine",
+        "date": "1996-03-27",
+        "coordinates": {
+            "latitude": 36.3167,
+            "longitude": 2.8667
+        },
+        "locationName": "Tibhirine",
+        "category": "terrorisme",
+        "summary": "Sept moines trappistes français enlevés et assassinés en Algérie.",
+        "funFact": "Le film 'Des hommes et des dieux' retrace leur histoire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Moines_de_Tibhirine"
+    },
+    {
+        "id": "int-8",
+        "title": "Disparition de Saint-Exupéry",
+        "date": "1944-07-31",
+        "coordinates": {
+            "latitude": 43.2833,
+            "longitude": 5.5500
+        },
+        "locationName": "Marseille",
+        "category": "mysteres",
+        "summary": "L'auteur du Petit Prince disparut lors d'une mission de reconnaissance.",
+        "funFact": "Des débris de son avion furent retrouvés en 2004 près de Marseille.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exupéry"
+    },
+    {
+        "id": "int-9",
+        "title": "Crash Rio-Paris",
+        "date": "2009-06-01",
+        "coordinates": {
+            "latitude": 3.0333,
+            "longitude": -30.5667
+        },
+        "locationName": "Océan Atlantique",
+        "category": "catastrophes",
+        "summary": "Le vol AF447 s'abîma dans l'Atlantique, tuant les 228 personnes à bord.",
+        "funFact": "Les boîtes noires furent retrouvées après 2 ans de recherches.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_447_Air_France"
+    },
+    {
+        "id": "int-10",
+        "title": "Mort de Romy Schneider",
+        "date": "1982-05-29",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "L'actrice franco-allemande mourut d'un arrêt cardiaque, brisée par la mort de son fils.",
+        "funFact": "Elle n'avait que 43 ans et son fils était mort un an plus tôt.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Romy_Schneider"
+    },
+    {
+        "id": "int-11",
+        "title": "Assassinat de Jean Jaurès",
+        "date": "1914-07-31",
+        "coordinates": {
+            "latitude": 48.8697,
+            "longitude": 2.3422
+        },
+        "locationName": "Paris",
+        "category": "histoire",
+        "summary": "Le leader socialiste pacifiste assassiné au Café du Croissant, 3 jours avant la guerre.",
+        "funFact": "Son assassin Raoul Villain fut acquitté en 1919.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Jean_Jaurès"
+    },
+    {
+        "id": "int-12",
+        "title": "Mort de Claude François",
+        "date": "1978-03-11",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "Le chanteur mourut électrocuté en changeant une ampoule dans sa baignoire.",
+        "funFact": "Sa chanson 'My Way' devint l'une des plus reprises au monde.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Claude_François"
+    },
+    {
+        "id": "int-13",
+        "title": "Attentat du DC-10 d'UTA",
+        "date": "1989-09-19",
+        "coordinates": {
+            "latitude": 17.0000,
+            "longitude": 12.0000
+        },
+        "locationName": "Désert du Ténéré",
+        "category": "terrorisme",
+        "summary": "Une bombe détruisit l'avion au-dessus du Niger, tuant 170 personnes.",
+        "funFact": "Un mémorial visible depuis l'espace fut construit dans le désert.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_772_UTA"
+    },
+    {
+        "id": "int-14",
+        "title": "Mort de Mike Brant",
+        "date": "1975-04-25",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "Le chanteur israélo-français se jeta du 6e étage de son appartement parisien.",
+        "funFact": "Il avait déjà tenté de se suicider quelques mois auparavant.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Mike_Brant"
+    },
+    {
+        "id": "int-15",
+        "title": "Crash de Charm el-Cheikh",
+        "date": "2004-01-03",
+        "coordinates": {
+            "latitude": 27.9772,
+            "longitude": 34.3947
+        },
+        "locationName": "Charm el-Cheikh",
+        "category": "catastrophes",
+        "summary": "Un Boeing 737 s'écrasa dans la mer Rouge, tuant 148 personnes dont 133 Français.",
+        "funFact": "La plupart des victimes revenaient de vacances.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_604_Flash_Airlines"
+    },
+    {
+        "id": "cel-1",
+        "title": "Assassinat de John Lennon",
+        "date": "1980-12-08",
+        "coordinates": {
+            "latitude": 40.7767,
+            "longitude": -73.9761
+        },
+        "locationName": "New York",
+        "category": "morts-celebres",
+        "summary": "L'ex-Beatle fut abattu devant son immeuble par Mark David Chapman.",
+        "funFact": "Chapman avait obtenu un autographe de Lennon quelques heures avant.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/John_Lennon"
+    },
+    {
+        "id": "cel-2",
+        "title": "Mort de Marilyn Monroe",
+        "date": "1962-08-05",
+        "coordinates": {
+            "latitude": 34.0522,
+            "longitude": -118.2437
+        },
+        "locationName": "Los Angeles",
+        "category": "morts-celebres",
+        "summary": "L'icône hollywoodienne mourut d'une overdose de barbituriques dans des circonstances troubles.",
+        "funFact": "L'enquête conclut au suicide mais de nombreuses théories persistent.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Marilyn_Monroe"
+    },
+    {
+        "id": "cel-3",
+        "title": "Mort d'Elvis Presley",
+        "date": "1977-08-16",
+        "coordinates": {
+            "latitude": 35.0477,
+            "longitude": -89.9902
+        },
+        "locationName": "Memphis",
+        "category": "morts-celebres",
+        "summary": "Le roi du rock mourut d'une crise cardiaque à Graceland, sa demeure.",
+        "funFact": "Il fut retrouvé inconscient dans sa salle de bain.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Elvis_Presley"
+    },
+    {
+        "id": "cel-4",
+        "title": "Mort de Michael Jackson",
+        "date": "2009-06-25",
+        "coordinates": {
+            "latitude": 34.0901,
+            "longitude": -118.4065
+        },
+        "locationName": "Los Angeles",
+        "category": "morts-celebres",
+        "summary": "Le roi de la pop mourut d'une overdose de propofol administré par son médecin.",
+        "funFact": "Son médecin Conrad Murray fut condamné pour homicide involontaire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+        "id": "cel-5",
+        "title": "Mort de Freddie Mercury",
+        "date": "1991-11-24",
+        "coordinates": {
+            "latitude": 51.5074,
+            "longitude": -0.1278
+        },
+        "locationName": "Londres",
+        "category": "morts-celebres",
+        "summary": "Le chanteur de Queen s'éteignit du sida, un jour après l'avoir révélé publiquement.",
+        "funFact": "Il avait fait ajouter une plaque 'Mr Bad Guy' sur sa porte d'entrée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Freddie_Mercury"
+    },
+    {
+        "id": "cel-6",
+        "title": "Mort de Kurt Cobain",
+        "date": "1994-04-05",
+        "coordinates": {
+            "latitude": 47.6062,
+            "longitude": -122.3321
+        },
+        "locationName": "Seattle",
+        "category": "morts-celebres",
+        "summary": "Le leader de Nirvana se suicida à 27 ans, rejoignant le 'Club des 27'.",
+        "funFact": "Son corps ne fut découvert que 3 jours plus tard par un électricien.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Kurt_Cobain"
+    },
+    {
+        "id": "cel-7",
+        "title": "Mort de Jimi Hendrix",
+        "date": "1970-09-18",
+        "coordinates": {
+            "latitude": 51.5074,
+            "longitude": -0.1902
+        },
+        "locationName": "Londres",
+        "category": "morts-celebres",
+        "summary": "Le guitariste légendaire mourut asphyxié par son vomissement après avoir pris des somnifères.",
+        "funFact": "Il n'avait que 27 ans, comme d'autres légendes du rock.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Jimi_Hendrix"
+    },
+    {
+        "id": "cel-8",
+        "title": "Mort de Janis Joplin",
+        "date": "1970-10-04",
+        "coordinates": {
+            "latitude": 34.0983,
+            "longitude": -118.3267
+        },
+        "locationName": "Hollywood",
+        "category": "morts-celebres",
+        "summary": "La chanteuse mourut d'une overdose d'héroïne dans une chambre d'hôtel.",
+        "funFact": "Elle laissa 2 500 dollars pour une fête d'adieu dans son testament.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Janis_Joplin"
+    },
+    {
+        "id": "cel-9",
+        "title": "Mort de Jim Morrison",
+        "date": "1971-07-03",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "Le chanteur des Doors fut retrouvé mort dans sa baignoire à Paris.",
+        "funFact": "Aucune autopsie ne fut pratiquée, laissant planer le mystère.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Jim_Morrison"
+    },
+    {
+        "id": "cel-10",
+        "title": "Mort de Bob Marley",
+        "date": "1981-05-11",
+        "coordinates": {
+            "latitude": 25.7617,
+            "longitude": -80.1918
+        },
+        "locationName": "Miami",
+        "category": "morts-celebres",
+        "summary": "La légende du reggae succomba à un mélanome malin à 36 ans.",
+        "funFact": "Il refusa l'amputation de son orteil pour des raisons religieuses.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Bob_Marley"
+    },
+    {
+        "id": "cel-11",
+        "title": "Mort d'Amy Winehouse",
+        "date": "2011-07-23",
+        "coordinates": {
+            "latitude": 51.5362,
+            "longitude": -0.1495
+        },
+        "locationName": "Londres",
+        "category": "morts-celebres",
+        "summary": "La chanteuse britannique mourut d'une intoxication alcoolique à 27 ans.",
+        "funFact": "Dernière entrée du 'Club des 27' des musiciens morts à cet âge.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Amy_Winehouse"
+    },
+    {
+        "id": "cel-12",
+        "title": "Mort de Whitney Houston",
+        "date": "2012-02-11",
+        "coordinates": {
+            "latitude": 34.0522,
+            "longitude": -118.4028
+        },
+        "locationName": "Beverly Hills",
+        "category": "morts-celebres",
+        "summary": "La diva se noya dans sa baignoire, la cocaïne étant un facteur contributif.",
+        "funFact": "Elle mourut la veille des Grammy Awards où elle devait chanter.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Whitney_Houston"
+    },
+    {
+        "id": "cel-13",
+        "title": "Mort de Prince",
+        "date": "2016-04-21",
+        "coordinates": {
+            "latitude": 44.8537,
+            "longitude": -93.5616
+        },
+        "locationName": "Minneapolis",
+        "category": "morts-celebres",
+        "summary": "L'artiste mourut d'une overdose accidentelle de fentanyl dans son studio.",
+        "funFact": "Six jours avant, son avion avait fait un atterrissage d'urgence pour overdose.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Prince_(musicien)"
+    },
+    {
+        "id": "cel-14",
+        "title": "Mort de Kobe Bryant",
+        "date": "2020-01-26",
+        "coordinates": {
+            "latitude": 34.1361,
+            "longitude": -118.7028
+        },
+        "locationName": "Calabasas",
+        "category": "morts-celebres",
+        "summary": "La légende du basket périt avec sa fille dans un crash d'hélicoptère.",
+        "funFact": "9 personnes périrent dans l'accident dû au brouillard.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Kobe_Bryant"
+    },
+    {
+        "id": "cel-15",
+        "title": "Assassinat de Tupac Shakur",
+        "date": "1996-09-13",
+        "coordinates": {
+            "latitude": 36.1699,
+            "longitude": -115.1398
+        },
+        "locationName": "Las Vegas",
+        "category": "morts-celebres",
+        "summary": "Le rappeur fut abattu dans une fusillade en voiture, le meurtre reste non élucidé.",
+        "funFact": "Il mourut 6 jours après les tirs, à seulement 25 ans.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Tupac_Shakur"
+    },
+    {
+        "id": "cel-16",
+        "title": "Assassinat de Notorious B.I.G.",
+        "date": "1997-03-09",
+        "coordinates": {
+            "latitude": 34.0522,
+            "longitude": -118.2437
+        },
+        "locationName": "Los Angeles",
+        "category": "morts-celebres",
+        "summary": "Le rappeur fut abattu 6 mois après Tupac, alimentant les théories de vendetta.",
+        "funFact": "Son album 'Life After Death' sortit 16 jours après sa mort.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/The_Notorious_B.I.G."
+    },
+    {
+        "id": "cel-17",
+        "title": "Mort de James Dean",
+        "date": "1955-09-30",
+        "coordinates": {
+            "latitude": 35.7258,
+            "longitude": -120.3181
+        },
+        "locationName": "Cholame",
+        "category": "morts-celebres",
+        "summary": "L'icône rebelle mourut dans un accident de voiture à 24 ans.",
+        "funFact": "Sa Porsche était surnommée 'Little Bastard' et est réputée maudite.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/James_Dean"
+    },
+    {
+        "id": "cel-18",
+        "title": "Mort de Grace Kelly",
+        "date": "1982-09-14",
+        "coordinates": {
+            "latitude": 43.7384,
+            "longitude": 7.4246
+        },
+        "locationName": "Monaco",
+        "category": "morts-celebres",
+        "summary": "La princesse de Monaco mourut d'un AVC au volant, sa voiture dévalant une falaise.",
+        "funFact": "Sa fille Stéphanie, passagère, survécut mais fut traumatisée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Grace_Kelly"
+    },
+    {
+        "id": "cel-19",
+        "title": "Mort d'Ayrton Senna",
+        "date": "1994-05-01",
+        "coordinates": {
+            "latitude": 44.3439,
+            "longitude": 11.7167
+        },
+        "locationName": "Imola",
+        "category": "morts-celebres",
+        "summary": "Le triple champion de F1 périt lors du GP de Saint-Marin.",
+        "funFact": "Il fut fait chevalier de l'Ordre de l'Empire britannique à titre posthume.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Ayrton_Senna"
+    },
+    {
+        "id": "cel-20",
+        "title": "Mort de Bruce Lee",
+        "date": "1973-07-20",
+        "coordinates": {
+            "latitude": 22.3193,
+            "longitude": 114.1694
+        },
+        "locationName": "Hong Kong",
+        "category": "morts-celebres",
+        "summary": "La légende des arts martiaux mourut d'un œdème cérébral à 32 ans.",
+        "funFact": "Sa mort reste mystérieuse, certains évoquent une malédiction familiale.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Bruce_Lee"
+    },
+    {
+        "id": "cel-21",
+        "title": "Mort d'Édith Piaf",
+        "date": "1963-10-10",
+        "coordinates": {
+            "latitude": 43.5528,
+            "longitude": 7.0174
+        },
+        "locationName": "Grasse",
+        "category": "morts-celebres",
+        "summary": "La Môme s'éteignit à 47 ans, épuisée par la maladie et les excès.",
+        "funFact": "Jean Cocteau mourut le même jour en apprenant sa disparition.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Édith_Piaf"
+    },
+    {
+        "id": "cel-22",
+        "title": "Mort de Serge Gainsbourg",
+        "date": "1991-03-02",
+        "coordinates": {
+            "latitude": 48.8556,
+            "longitude": 2.3233
+        },
+        "locationName": "Paris",
+        "category": "morts-celebres",
+        "summary": "L'artiste provocateur succomba à une crise cardiaque à 62 ans.",
+        "funFact": "Sa maison rue de Verneuil est devenue un lieu de pèlerinage.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg"
+    },
+    {
+        "id": "cel-23",
+        "title": "Mort de Johnny Hallyday",
+        "date": "2017-12-05",
+        "coordinates": {
+            "latitude": 48.8566,
+            "longitude": 2.3522
+        },
+        "locationName": "Marnes-la-Coquette",
+        "category": "morts-celebres",
+        "summary": "L'idole des jeunes s'éteignit d'un cancer du poumon à 74 ans.",
+        "funFact": "Plus de 1 million de personnes assistèrent à son hommage national.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Johnny_Hallyday"
+    },
+    {
+        "id": "cel-24",
+        "title": "Mort de Charlie Chaplin",
+        "date": "1977-12-25",
+        "coordinates": {
+            "latitude": 46.4667,
+            "longitude": 6.8500
+        },
+        "locationName": "Vevey",
+        "category": "morts-celebres",
+        "summary": "Le génie du cinéma muet mourut paisiblement le jour de Noël en Suisse.",
+        "funFact": "Son corps fut volé puis retrouvé 11 semaines plus tard.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+        "id": "cel-25",
+        "title": "Mort de David Bowie",
+        "date": "2016-01-10",
+        "coordinates": {
+            "latitude": 40.7128,
+            "longitude": -74.0060
+        },
+        "locationName": "New York",
+        "category": "morts-celebres",
+        "summary": "Le caméléon du rock mourut d'un cancer 2 jours après son dernier album.",
+        "funFact": "'Blackstar' était son testament artistique, préparé en secret.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/David_Bowie"
+    }
+]
