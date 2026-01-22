@@ -5,6 +5,7 @@ import { CategoryNav } from './components/CategoryNav';
 import { SearchBar } from './components/SearchBar';
 import { ControlButtons } from './components/ControlButtons';
 import { Timeline } from './components/Timeline';
+import { StatsPanel } from './components/StatsPanel';
 import { useStore } from './store/useStore';
 import { Search } from 'lucide-react';
 import gsap from 'gsap';
@@ -192,6 +193,7 @@ function App() {
         <CategoryNav />
         <ControlButtons />
         <Timeline />
+        <StatsPanel />
 
         {/* Header */}
         <header style={{
