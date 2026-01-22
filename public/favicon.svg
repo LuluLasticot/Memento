@@ -1,15 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0a0a0a"/>
-      <stop offset="100%" style="stop-color:#050505"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#4a0404"/>
-      <stop offset="100%" style="stop-color:#8b0000"/>
-    </linearGradient>
-  </defs>
-  <rect width="100" height="100" rx="20" fill="url(#bg)"/>
-  <text x="50" y="62" font-family="Georgia, serif" font-size="48" font-weight="600" fill="#e0e0e0" text-anchor="middle">M</text>
-  <rect x="20" y="78" width="60" height="3" rx="1.5" fill="url(#accent)"/>
+<svg width="3000" height="3000" viewBox="0 0 3000 3000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="3000" height="3000" rx="550" fill="black"/>
+<path d="M913.991 2391.32H373.979V2344.6C586.363 2344.6 586.372 2147.24 591.502 2107.49C595.035 2080.1 647.454 1243.53 673.222 828.673C678.744 675.171 545.12 656.651 477.201 656.651V608.683H949.05L1504.44 2021.59L2067.38 608.683H2527.38V653.866C2301.65 677.218 2334.61 800.433 2332.78 849.759C2331.75 877.78 2386.94 1731.07 2414.67 2154.21C2433.45 2330.58 2532.6 2323.27 2626.02 2345.36V2391.32H1968.69V2344.8C2158.42 2328.01 2168.83 2235.35 2168.83 2192.98C2168.83 2159.09 2115.54 1279.05 2088.89 843.272L1468.12 2391.32H1394.03L778.291 840.023L707.737 2161.79C707.737 2317.1 844.96 2339.07 913.991 2344.6V2391.32Z" fill="#ECECEC"/>
+<rect x="817.948" y="2622.51" width="1364.1" height="46.2412" rx="23.1206" fill="#3D0403"/>
 </svg>
