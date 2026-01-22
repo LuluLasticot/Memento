@@ -1558,5 +1558,327 @@
         "summary": "Le caméléon du rock mourut d'un cancer 2 jours après son dernier album.",
         "funFact": "'Blackstar' était son testament artistique, préparé en secret.",
         "sourceUrl": "https://fr.wikipedia.org/wiki/David_Bowie"
+    },
+    {
+        "id": "qc-1",
+        "title": "Fusillade de l'École Polytechnique",
+        "date": "1989-12-06",
+        "coordinates": {
+            "latitude": 45.5048,
+            "longitude": -73.6132
+        },
+        "locationName": "Montréal, Québec",
+        "category": "terrorisme",
+        "summary": "Marc Lépine tua 14 femmes à l'École Polytechnique dans un acte de violence antiféministe.",
+        "funFact": "Le 6 décembre est devenu la Journée nationale de commémoration contre la violence faite aux femmes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Tuerie_de_l%27%C3%89cole_polytechnique_de_Montr%C3%A9al"
+    },
+    {
+        "id": "qc-2",
+        "title": "Incendie du Laurier Palace",
+        "date": "1927-01-09",
+        "coordinates": {
+            "latitude": 45.5295,
+            "longitude": -73.5856
+        },
+        "locationName": "Montréal, Québec",
+        "category": "catastrophes",
+        "summary": "78 enfants périrent dans l'incendie d'un cinéma, ce qui changea les lois de sécurité.",
+        "funFact": "Ce drame mena à l'interdiction de cinéma pour les moins de 16 ans pendant des décennies.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_Laurier_Palace"
+    },
+    {
+        "id": "qc-3",
+        "title": "Crise d'Octobre - Mort de Pierre Laporte",
+        "date": "1970-10-17",
+        "coordinates": {
+            "latitude": 45.4815,
+            "longitude": -73.4567
+        },
+        "locationName": "Saint-Hubert, Québec",
+        "category": "terrorisme",
+        "summary": "Le ministre Pierre Laporte fut assassiné par le FLQ pendant la Crise d'Octobre.",
+        "funFact": "C'est la seule fois où la Loi sur les mesures de guerre fut utilisée en temps de paix au Canada.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Crise_d%27Octobre"
+    },
+    {
+        "id": "qc-4",
+        "title": "Tragédie de Lac-Mégantic",
+        "date": "2013-07-06",
+        "coordinates": {
+            "latitude": 45.5836,
+            "longitude": -70.8833
+        },
+        "locationName": "Lac-Mégantic, Québec",
+        "category": "catastrophes",
+        "summary": "Un train-citerne déraillla et explosa, tuant 47 personnes et détruisant le centre-ville.",
+        "funFact": "Les 72 wagons contenaient 7,7 millions de litres de pétrole brut.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Catastrophe_ferroviaire_de_Lac-M%C3%A9gantic"
+    },
+    {
+        "id": "qc-5",
+        "title": "Affaire Aurore Gagnon",
+        "date": "1920-02-12",
+        "coordinates": {
+            "latitude": 46.5333,
+            "longitude": -71.8833
+        },
+        "locationName": "Sainte-Philomène-de-Fortierville, Québec",
+        "category": "affaires-criminelles",
+        "summary": "Aurore Gagnon, 10 ans, mourut des suites de mauvais traitements infligés par sa belle-mère.",
+        "funFact": "Son histoire inspira le film 'Aurore, l'enfant martyre', qui resta longtemps le plus populaire au Québec.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Aurore_Gagnon"
+    },
+    {
+        "id": "qc-6",
+        "title": "Fusillade de la mosquée de Québec",
+        "date": "2017-01-29",
+        "coordinates": {
+            "latitude": 46.7753,
+            "longitude": -71.3150
+        },
+        "locationName": "Québec",
+        "category": "terrorisme",
+        "summary": "Alexandre Bissonnette tua 6 personnes au Centre culturel islamique de Québec.",
+        "funFact": "Le 29 janvier est devenu la Journée nationale de commémoration de l'attentat à la mosquée de Québec.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_de_la_mosqu%C3%A9e_de_Qu%C3%A9bec"
+    },
+    {
+        "id": "qc-7",
+        "title": "Pont de Québec - Premier effondrement",
+        "date": "1907-08-29",
+        "coordinates": {
+            "latitude": 46.7500,
+            "longitude": -71.2833
+        },
+        "locationName": "Québec",
+        "category": "catastrophes",
+        "summary": "La travée sud du pont s'effondra, tuant 75 ouvriers dans l'une des pires catastrophes d'ingénierie.",
+        "funFact": "Le pont s'effondra une deuxième fois en 1916, tuant 13 personnes de plus.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Pont_de_Qu%C3%A9bec"
+    },
+    {
+        "id": "qc-8",
+        "title": "Mort de Dédé Fortin",
+        "date": "2000-05-08",
+        "coordinates": {
+            "latitude": 45.5231,
+            "longitude": -73.6013
+        },
+        "locationName": "Montréal, Québec",
+        "category": "morts-celebres",
+        "summary": "Le chanteur des Colocs se suicida à 37 ans, iconique de la musique québécoise.",
+        "funFact": "Ses funérailles furent télévisées et rassemblèrent des milliers de fans.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/D%C3%A9d%C3%A9_Fortin"
+    },
+    {
+        "id": "af-1",
+        "title": "Génocide des Tutsis au Rwanda",
+        "date": "1994-04-07",
+        "coordinates": {
+            "latitude": -1.9403,
+            "longitude": 29.8739
+        },
+        "locationName": "Kigali, Rwanda",
+        "category": "histoire",
+        "summary": "800 000 à 1 million de Tutsis et Hutus modérés furent massacrés en 100 jours.",
+        "funFact": "La communauté internationale fut critiquée pour son inaction malgré les alertes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/G%C3%A9nocide_des_Tutsi_au_Rwanda"
+    },
+    {
+        "id": "af-2",
+        "title": "Crash de l'avion du président Habyarimana",
+        "date": "1994-04-06",
+        "coordinates": {
+            "latitude": -1.9686,
+            "longitude": 30.1312
+        },
+        "locationName": "Kigali, Rwanda",
+        "category": "mysteres",
+        "summary": "L'avion du président rwandais fut abattu, déclencheur du génocide. L'auteur reste controversé.",
+        "funFact": "L'enquête française fut close en 2018, attribuant l'attentat au FPR de Paul Kagame.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_6_avril_1994"
+    },
+    {
+        "id": "af-3",
+        "title": "Assassinat de Thomas Sankara",
+        "date": "1987-10-15",
+        "coordinates": {
+            "latitude": 12.3686,
+            "longitude": -1.5275
+        },
+        "locationName": "Ouagadougou, Burkina Faso",
+        "category": "histoire",
+        "summary": "Le président révolutionnaire fut assassiné lors d'un coup d'État de son ami Blaise Compaoré.",
+        "funFact": "Sankara était surnommé 'le Che Guevara africain' pour ses idéaux socialistes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Thomas_Sankara"
+    },
+    {
+        "id": "af-4",
+        "title": "Naufrage du Joola",
+        "date": "2002-09-26",
+        "coordinates": {
+            "latitude": 12.8628,
+            "longitude": -16.8206
+        },
+        "locationName": "Gambie",
+        "category": "catastrophes",
+        "summary": "Le ferry sénégalais coula avec près de 2000 passagers, le pire naufrage civil.",
+        "funFact": "Le navire avait une capacité officielle de 580 personnes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Naufrage_du_Joola"
+    },
+    {
+        "id": "af-5",
+        "title": "Attentat du Grand-Bassam",
+        "date": "2016-03-13",
+        "coordinates": {
+            "latitude": 5.2000,
+            "longitude": -3.7333
+        },
+        "locationName": "Grand-Bassam, Côte d'Ivoire",
+        "category": "terrorisme",
+        "summary": "Des terroristes d'AQMI attaquèrent une plage touristique, tuant 19 personnes.",
+        "funFact": "C'était la première attaque terroriste en Côte d'Ivoire depuis la fin de la guerre civile.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_Grand-Bassam"
+    },
+    {
+        "id": "af-6",
+        "title": "Explosion de l'usine AZF",
+        "date": "2001-09-21",
+        "coordinates": {
+            "latitude": 43.5667,
+            "longitude": 1.4333
+        },
+        "locationName": "Toulouse, France",
+        "category": "catastrophes",
+        "summary": "L'explosion d'un stock de nitrate d'ammonium tua 31 personnes et blessa 2500.",
+        "funFact": "Survenue 10 jours après le 11 septembre, certains crurent d'abord à un attentat.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Explosion_de_l%27usine_AZF_de_Toulouse"
+    },
+    {
+        "id": "af-7",
+        "title": "Guerre civile algérienne - Massacres de Bentalha",
+        "date": "1997-09-22",
+        "coordinates": {
+            "latitude": 36.6500,
+            "longitude": 3.0667
+        },
+        "locationName": "Bentalha, Algérie",
+        "category": "terrorisme",
+        "summary": "Des groupes islamistes massacrèrent entre 200 et 400 civils en une nuit.",
+        "funFact": "La photo 'La Madone de Bentalha' remporta le World Press Photo 1997.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Bentalha"
+    },
+    {
+        "id": "af-8",
+        "title": "Attentat de l'hôtel Radisson Blu de Bamako",
+        "date": "2015-11-20",
+        "coordinates": {
+            "latitude": 12.6500,
+            "longitude": -7.9833
+        },
+        "locationName": "Bamako, Mali",
+        "category": "terrorisme",
+        "summary": "Des terroristes prirent en otage 170 personnes dans un hôtel, tuant 22 personnes.",
+        "funFact": "L'attaque eut lieu une semaine après les attentats de Paris du 13 novembre.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_Radisson_Blu_de_Bamako"
+    },
+    {
+        "id": "af-9",
+        "title": "Massacre de Lumumba",
+        "date": "1961-01-17",
+        "coordinates": {
+            "latitude": -11.6667,
+            "longitude": 27.4667
+        },
+        "locationName": "Katanga, Congo",
+        "category": "histoire",
+        "summary": "Patrice Lumumba, premier Premier ministre du Congo, fut assassiné avec la complicité belge et américaine.",
+        "funFact": "En 2022, la Belgique restitua symboliquement une dent de Lumumba à sa famille.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Patrice_Lumumba"
+    },
+    {
+        "id": "af-10",
+        "title": "Éruption du Nyiragongo",
+        "date": "2002-01-17",
+        "coordinates": {
+            "latitude": -1.5167,
+            "longitude": 29.2500
+        },
+        "locationName": "Goma, RD Congo",
+        "category": "catastrophes",
+        "summary": "Le volcan entra en éruption, détruisant 40% de la ville de Goma et tuant 147 personnes.",
+        "funFact": "La lave du Nyiragongo est la plus fluide au monde, pouvant atteindre 100 km/h.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Nyiragongo"
+    },
+    {
+        "id": "int-16",
+        "title": "Crash du vol Rio-Paris AF447",
+        "date": "2009-06-01",
+        "coordinates": {
+            "latitude": 2.9833,
+            "longitude": -30.5667
+        },
+        "locationName": "Océan Atlantique",
+        "category": "catastrophes",
+        "summary": "L'Airbus A330 s'abîma dans l'Atlantique, tuant 228 personnes dont 72 Français.",
+        "funFact": "L'épave ne fut retrouvée qu'en 2011, à près de 4000 mètres de profondeur.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_447_Air_France"
+    },
+    {
+        "id": "int-17",
+        "title": "Massacre de Charlie Hebdo",
+        "date": "2015-01-07",
+        "coordinates": {
+            "latitude": 48.8590,
+            "longitude": 2.3706
+        },
+        "locationName": "Paris, France",
+        "category": "terrorisme",
+        "summary": "Deux terroristes attaquèrent les locaux de Charlie Hebdo, tuant 12 personnes dont Cabu et Wolinski.",
+        "funFact": "La marche du 11 janvier rassembla 4 millions de personnes, la plus grande manifestation de l'histoire de France.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_contre_Charlie_Hebdo"
+    },
+    {
+        "id": "int-18",
+        "title": "Attentat de Nice",
+        "date": "2016-07-14",
+        "coordinates": {
+            "latitude": 43.6948,
+            "longitude": 7.2663
+        },
+        "locationName": "Nice, France",
+        "category": "terrorisme",
+        "summary": "Un camion fonça dans la foule sur la Promenade des Anglais, tuant 86 personnes.",
+        "funFact": "L'attentat eut lieu lors du feu d'artifice du 14 juillet, jour de la fête nationale.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_14_juillet_2016_%C3%A0_Nice"
+    },
+    {
+        "id": "int-19",
+        "title": "Disparition du vol MH370",
+        "date": "2014-03-08",
+        "coordinates": {
+            "latitude": -37.5000,
+            "longitude": 89.0000
+        },
+        "locationName": "Océan Indien",
+        "category": "mysteres",
+        "summary": "L'avion de Malaysia Airlines disparut avec 239 personnes, le plus grand mystère de l'aviation.",
+        "funFact": "Malgré les plus grandes recherches de l'histoire, l'épave n'a jamais été retrouvée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_370_Malaysia_Airlines"
+    },
+    {
+        "id": "int-20",
+        "title": "Incendie de Notre-Dame de Paris",
+        "date": "2019-04-15",
+        "coordinates": {
+            "latitude": 48.8530,
+            "longitude": 2.3499
+        },
+        "locationName": "Paris, France",
+        "category": "catastrophes",
+        "summary": "Un incendie dévasta la cathédrale, détruisant la flèche et une grande partie de la toiture.",
+        "funFact": "Un milliard d'euros de dons furent récoltés en quelques jours pour la reconstruction.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris"
     }
 ]
