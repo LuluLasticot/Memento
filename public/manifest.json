@@ -1,0 +1,30 @@
+{
+    "name": "MEMENTO - Archives de l'Histoire Sombre",
+    "short_name": "MEMENTO",
+    "description": "Explorez les événements sombres de l'histoire francophone",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#050505",
+    "theme_color": "#050505",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "education",
+        "entertainment"
+    ],
+    "lang": "fr",
+    "dir": "ltr"
+}
