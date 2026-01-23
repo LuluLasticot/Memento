@@ -7,6 +7,7 @@ import { ControlButtons } from './components/ControlButtons';
 import { Timeline } from './components/Timeline';
 import { StatsPanel } from './components/StatsPanel';
 import { Onboarding } from './components/Onboarding';
+import { FilterPanel } from './components/FilterPanel';
 import { useStore } from './store/useStore';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
 import { Search } from 'lucide-react';
@@ -200,6 +201,7 @@ function App() {
         <Timeline />
         <StatsPanel />
         <Onboarding />
+        <FilterPanel />
 
         {/* Header */}
         <header style={{

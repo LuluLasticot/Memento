@@ -1,5 +1,6 @@
 import { create } from 'zustand';
-import type { DarkEvent, EventCategory } from '../types';
+import type { DarkEvent, EventCategory, Region } from '../types';
+import { REGIONS } from '../types';
 import eventsData from '../data/events.json';
 import { CATEGORIES } from '../config/categories';
 
@@ -25,6 +26,8 @@ interface AppState {
     shouldResetView: boolean;
     activeCategories: Set<EventCategory>;
     timelineRange: [number, number];
+    regionFilter: Region;
+    searchQuery: string;
 
     selectEvent: (event: DarkEvent | null) => void;
     setIntroComplete: (completed: boolean) => void;
@@ -33,6 +36,8 @@ interface AppState {
     toggleCategory: (categoryId: EventCategory) => void;
     setAllCategories: (active: boolean) => void;
     setTimelineRange: (range: [number, number]) => void;
+    setRegionFilter: (region: Region) => void;
+    setSearchQuery: (query: string) => void;
 }
 
 // Initialize with all categories active
@@ -45,6 +50,8 @@ export const useStore = create<AppState>((set) => ({
     shouldResetView: false,
     activeCategories: allCategoryIds,
     timelineRange: [MIN_YEAR, MAX_YEAR],
+    regionFilter: 'all',
+    searchQuery: '',
 
     selectEvent: (event) => set({ selectedEvent: event }),
     setIntroComplete: (completed) => set({ isIntroComplete: completed }),
@@ -68,15 +75,44 @@ export const useStore = create<AppState>((set) => ({
             : new Set()
     }),
 
-    setTimelineRange: (range) => set({ timelineRange: range })
+    setTimelineRange: (range) => set({ timelineRange: range }),
+    setRegionFilter: (region) => set({ regionFilter: region }),
+    setSearchQuery: (query) => set({ searchQuery: query })
 }));
 
-// Selector for filtered events - includes timeline filtering
+// Helper function to check if coordinates are within region bounds
+const isInRegion = (lat: number, lng: number, region: Region): boolean => {
+    if (region === 'all') return true;
+    const regionData = REGIONS.find(r => r.id === region);
+    if (!regionData?.bounds) return true;
+    const { minLat, maxLat, minLng, maxLng } = regionData.bounds;
+    return lat >= minLat && lat <= maxLat && lng >= minLng && lng <= maxLng;
+};
+
+// Selector for filtered events - includes all filters
 export const selectFilteredEvents = (state: AppState): DarkEvent[] => {
+    const query = state.searchQuery.toLowerCase().trim();
+
     return state.events.filter(e => {
         const year = new Date(e.date).getFullYear();
-        return state.activeCategories.has(e.category) &&
-            year >= state.timelineRange[0] &&
-            year <= state.timelineRange[1];
+        const { latitude, longitude } = e.coordinates;
+
+        // Category filter
+        if (!state.activeCategories.has(e.category)) return false;
+
+        // Timeline filter
+        if (year < state.timelineRange[0] || year > state.timelineRange[1]) return false;
+
+        // Region filter
+        if (!isInRegion(latitude, longitude, state.regionFilter)) return false;
+
+        // Search query filter
+        if (query) {
+            const searchText = `${e.title} ${e.locationName} ${e.summary}`.toLowerCase();
+            if (!searchText.includes(query)) return false;
+        }
+
+        return true;
     });
 };
+
