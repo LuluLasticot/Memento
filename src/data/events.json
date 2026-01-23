@@ -265,7 +265,7 @@
         "locationName": "Nice",
         "category": "terrorisme",
         "summary": "Un camion fonça sur la foule pendant les festivités du 14 juillet, tuant 86 personnes.",
-        "funFact": "La Promenade des Anglais fut rebaptisée temporairement en hommage aux victimes.",
+        "funFact": "L'attentat eut lieu lors du feu d'artifice du 14 juillet, jour de la fête nationale.",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_14_juillet_2016_à_Nice",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Promenade_des_Anglais_à_Nice.jpg/800px-Promenade_des_Anglais_à_Nice.jpg"
     },
@@ -1840,20 +1840,6 @@
         "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_contre_Charlie_Hebdo"
     },
     {
-        "id": "int-18",
-        "title": "Attentat de Nice",
-        "date": "2016-07-14",
-        "coordinates": {
-            "latitude": 43.6948,
-            "longitude": 7.2663
-        },
-        "locationName": "Nice, France",
-        "category": "terrorisme",
-        "summary": "Un camion fonça dans la foule sur la Promenade des Anglais, tuant 86 personnes.",
-        "funFact": "L'attentat eut lieu lors du feu d'artifice du 14 juillet, jour de la fête nationale.",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_du_14_juillet_2016_%C3%A0_Nice"
-    },
-    {
         "id": "int-19",
         "title": "Disparition du vol MH370",
         "date": "2014-03-08",
@@ -2398,20 +2384,6 @@
         "summary": "Un avion de la Pan Am explosa en vol après un attentat libyen, tuant 270 personnes.",
         "funFact": "Des débris de l'avion furent retrouvés dans un rayon de 130 km.",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_de_Lockerbie"
-    },
-    {
-        "id": "int-58",
-        "title": "Mort de Diana",
-        "date": "1997-08-31",
-        "coordinates": {
-            "latitude": 48.8638,
-            "longitude": 2.3011
-        },
-        "locationName": "Paris, France",
-        "category": "morts-celebres",
-        "summary": "La princesse Diana mourut dans un accident de voiture dans le tunnel de l'Alma.",
-        "funFact": "Plus de 2,5 milliards de personnes regardèrent ses funérailles à la télévision.",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Mort_de_Diana_Spencer"
     },
     {
         "id": "int-59",
@@ -2971,7 +2943,7 @@
         "category": "histoire",
         "summary": "Le navire torpillé par un sous-marin soviétique causa environ 9000 morts.",
         "funFact": "C'est le naufrage le plus meurtrier de l'histoire maritime.",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Wilhelm_Gustloff_(navire)"
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Wilhelm_Gustloff_(paquebot)"
     },
     {
         "id": "int-99",

@@ -6,7 +6,9 @@ import { SearchBar } from './components/SearchBar';
 import { ControlButtons } from './components/ControlButtons';
 import { Timeline } from './components/Timeline';
 import { StatsPanel } from './components/StatsPanel';
+import { Onboarding } from './components/Onboarding';
 import { useStore } from './store/useStore';
+import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
 import { Search } from 'lucide-react';
 import gsap from 'gsap';
 
@@ -17,6 +19,9 @@ function App() {
   const activeCategories = useStore(state => state.activeCategories);
   const [isMobile, setIsMobile] = useState(false);
   const [showMobileSearch, setShowMobileSearch] = useState(false);
+
+  // Keyboard shortcuts
+  useKeyboardShortcuts();
 
   useEffect(() => {
     const checkMobile = () => setIsMobile(window.innerWidth < 768);
@@ -194,6 +199,7 @@ function App() {
         <ControlButtons />
         <Timeline />
         <StatsPanel />
+        <Onboarding />
 
         {/* Header */}
         <header style={{
