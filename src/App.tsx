@@ -18,11 +18,26 @@ function App() {
   const setIntroComplete = useStore(state => state.setIntroComplete);
   const events = useStore(state => state.events);
   const activeCategories = useStore(state => state.activeCategories);
+  const selectEvent = useStore(state => state.selectEvent);
   const [isMobile, setIsMobile] = useState(false);
   const [showMobileSearch, setShowMobileSearch] = useState(false);
 
   // Keyboard shortcuts
   useKeyboardShortcuts();
+
+  // Parse URL for event ID on load
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const eventId = params.get('event');
+    if (eventId) {
+      const event = events.find(e => e.id === eventId);
+      if (event) {
+        selectEvent(event);
+        // Skip intro if coming from shared link
+        setIntroComplete(true);
+      }
+    }
+  }, [events, selectEvent, setIntroComplete]);
 
   useEffect(() => {
     const checkMobile = () => setIsMobile(window.innerWidth < 768);

@@ -1,7 +1,7 @@
 import { useRef, useEffect, useState } from 'react';
 import { useStore } from '../store/useStore';
 import { getCategoryConfig } from '../config/categories';
-import { X, Calendar, MapPin, ExternalLink, Clock } from 'lucide-react';
+import { X, Calendar, MapPin, ExternalLink, Clock, Share2 } from 'lucide-react';
 import gsap from 'gsap';
 
 export const Interface = () => {
@@ -357,6 +357,55 @@ export const Interface = () => {
                                 <ExternalLink size={11} />
                             </a>
                         )}
+
+                        {/* Share Button */}
+                        <div style={{ marginTop: '16px', paddingTop: '16px', borderTop: '1px solid rgba(255,255,255,0.1)' }}>
+                            <button
+                                onClick={() => {
+                                    const shareUrl = `${window.location.origin}${window.location.pathname}?event=${selectedEvent.id}`;
+
+                                    // Update URL without reload
+                                    window.history.replaceState({}, '', shareUrl);
+
+                                    // Use Web Share API if available
+                                    if (navigator.share) {
+                                        navigator.share({
+                                            title: `MEMENTO - ${selectedEvent.title}`,
+                                            text: selectedEvent.summary,
+                                            url: shareUrl
+                                        }).catch(() => { });
+                                    } else {
+                                        // Fallback: copy to clipboard
+                                        navigator.clipboard.writeText(shareUrl).then(() => {
+                                            alert('Lien copié !');
+                                        });
+                                    }
+                                }}
+                                style={{
+                                    display: 'flex',
+                                    alignItems: 'center',
+                                    gap: '8px',
+                                    padding: '10px 16px',
+                                    backgroundColor: 'rgba(139, 0, 0, 0.2)',
+                                    border: '1px solid rgba(139, 0, 0, 0.4)',
+                                    borderRadius: '8px',
+                                    color: '#cc6666',
+                                    fontSize: '12px',
+                                    fontFamily: 'monospace',
+                                    cursor: 'pointer',
+                                    transition: 'all 0.2s'
+                                }}
+                                onMouseEnter={(e) => {
+                                    e.currentTarget.style.backgroundColor = 'rgba(139, 0, 0, 0.3)';
+                                }}
+                                onMouseLeave={(e) => {
+                                    e.currentTarget.style.backgroundColor = 'rgba(139, 0, 0, 0.2)';
+                                }}
+                            >
+                                <Share2 size={14} />
+                                Partager cet événement
+                            </button>
+                        </div>
 
                         {/* Bottom padding for mobile */}
                         {isMobile && <div style={{ height: '20px' }} />}
