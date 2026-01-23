@@ -33,8 +33,6 @@ interface AppState {
     toggleCategory: (categoryId: EventCategory) => void;
     setAllCategories: (active: boolean) => void;
     setTimelineRange: (range: [number, number]) => void;
-    isNavExpanded: boolean;
-    setNavExpanded: (expanded: boolean) => void;
 }
 
 // Initialize with all categories active
@@ -70,10 +68,7 @@ export const useStore = create<AppState>((set) => ({
             : new Set()
     }),
 
-    setTimelineRange: (range) => set({ timelineRange: range }),
-
-    isNavExpanded: false,
-    setNavExpanded: (expanded: boolean) => set({ isNavExpanded: expanded })
+    setTimelineRange: (range) => set({ timelineRange: range })
 }));
 
 // Selector for filtered events - includes timeline filtering

@@ -1880,5 +1880,1125 @@
         "summary": "Un incendie dévasta la cathédrale, détruisant la flèche et une grande partie de la toiture.",
         "funFact": "Un milliard d'euros de dons furent récoltés en quelques jours pour la reconstruction.",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris"
+    },
+    {
+        "id": "int-21",
+        "title": "Attentat du 11 septembre",
+        "date": "2001-09-11",
+        "coordinates": {
+            "latitude": 40.7115,
+            "longitude": -74.0134
+        },
+        "locationName": "New York, USA",
+        "category": "terrorisme",
+        "summary": "Attaques terroristes d'Al-Qaïda contre les tours jumelles du World Trade Center tuant près de 3000 personnes.",
+        "funFact": "Les tours jumelles s'effondrèrent en moins de 2 heures après l'impact.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+    },
+    {
+        "id": "int-22",
+        "title": "Bombardement atomique d'Hiroshima",
+        "date": "1945-08-06",
+        "coordinates": {
+            "latitude": 34.3853,
+            "longitude": 132.4553
+        },
+        "locationName": "Hiroshima, Japon",
+        "category": "histoire",
+        "summary": "La première bombe atomique utilisée en guerre tua instantanément 80 000 personnes.",
+        "funFact": "Le dôme de Genbaku, seul bâtiment resté debout près de l'épicentre, est aujourd'hui classé patrimoine mondial.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d%27Hiroshima_et_de_Nagasaki"
+    },
+    {
+        "id": "int-23",
+        "title": "Naufrage du Titanic",
+        "date": "1912-04-15",
+        "coordinates": {
+            "latitude": 41.7258,
+            "longitude": -49.9469
+        },
+        "locationName": "Atlantique Nord",
+        "category": "catastrophes",
+        "summary": "Le paquebot réputé insubmersible coula après avoir heurté un iceberg, tuant plus de 1500 personnes.",
+        "funFact": "Il n'y avait que 20 canots de sauvetage pour 2200 passagers.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Titanic"
+    },
+    {
+        "id": "int-24",
+        "title": "Accident nucléaire de Tchernobyl",
+        "date": "1986-04-26",
+        "coordinates": {
+            "latitude": 51.3890,
+            "longitude": 30.0992
+        },
+        "locationName": "Pripyat, Ukraine",
+        "category": "catastrophes",
+        "summary": "L'explosion du réacteur n°4 causa la pire catastrophe nucléaire civile de l'histoire.",
+        "funFact": "La ville de Pripyat reste une ville fantôme, interdite à l'habitation.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Catastrophe_nucl%C3%A9aire_de_Tchernobyl"
+    },
+    {
+        "id": "int-25",
+        "title": "Tremblement de terre de Haïti",
+        "date": "2010-01-12",
+        "coordinates": {
+            "latitude": 18.4433,
+            "longitude": -72.5711
+        },
+        "locationName": "Port-au-Prince, Haïti",
+        "category": "catastrophes",
+        "summary": "Un séisme de magnitude 7.0 dévasta Haïti, tuant plus de 200 000 personnes.",
+        "funFact": "Le palais présidentiel s'effondra, symbolisant l'ampleur de la destruction.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2010_en_Ha%C3%AFti"
+    },
+    {
+        "id": "int-26",
+        "title": "Tsunami de l'océan Indien",
+        "date": "2004-12-26",
+        "coordinates": {
+            "latitude": 3.3160,
+            "longitude": 95.8544
+        },
+        "locationName": "Sumatra, Indonésie",
+        "category": "catastrophes",
+        "summary": "Un séisme sous-marin de magnitude 9.1 déclencha un tsunami tuant plus de 230 000 personnes.",
+        "funFact": "Les vagues atteignirent jusqu'à 30 mètres de hauteur dans certaines zones.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9isme_et_tsunami_de_2004_dans_l%27oc%C3%A9an_Indien"
+    },
+    {
+        "id": "int-27",
+        "title": "Assassinat de JFK",
+        "date": "1963-11-22",
+        "coordinates": {
+            "latitude": 32.7788,
+            "longitude": -96.8083
+        },
+        "locationName": "Dallas, USA",
+        "category": "affaires-criminelles",
+        "summary": "Le président Kennedy fut assassiné lors d'une parade, un événement qui marqua l'histoire américaine.",
+        "funFact": "L'affaire reste controversée, avec de nombreuses théories du complot persistantes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Assassinat_de_John_F._Kennedy"
+    },
+    {
+        "id": "int-28",
+        "title": "Massacre de Srebrenica",
+        "date": "1995-07-11",
+        "coordinates": {
+            "latitude": 44.1069,
+            "longitude": 19.2989
+        },
+        "locationName": "Srebrenica, Bosnie",
+        "category": "histoire",
+        "summary": "Plus de 8000 hommes et garçons bosniaques furent massacrés par l'armée serbe.",
+        "funFact": "C'est le pire massacre en Europe depuis la Seconde Guerre mondiale.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Srebrenica"
+    },
+    {
+        "id": "int-29",
+        "title": "Catastrophe de Bhopal",
+        "date": "1984-12-03",
+        "coordinates": {
+            "latitude": 23.2599,
+            "longitude": 77.4126
+        },
+        "locationName": "Bhopal, Inde",
+        "category": "catastrophes",
+        "summary": "Une fuite de gaz toxique d'une usine Union Carbide tua plus de 15 000 personnes.",
+        "funFact": "C'est la pire catastrophe industrielle de l'histoire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Catastrophe_de_Bhopal"
+    },
+    {
+        "id": "int-30",
+        "title": "Explosion de Beyrouth",
+        "date": "2020-08-04",
+        "coordinates": {
+            "latitude": 33.9009,
+            "longitude": 35.5180
+        },
+        "locationName": "Beyrouth, Liban",
+        "category": "catastrophes",
+        "summary": "L'explosion de 2750 tonnes de nitrate d'ammonium dévasta le port et tua 218 personnes.",
+        "funFact": "L'explosion fut l'une des plus puissantes non-nucléaires de l'histoire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Explosions_du_port_de_Beyrouth_en_2020"
+    },
+    {
+        "id": "int-31",
+        "title": "Attentats de Londres",
+        "date": "2005-07-07",
+        "coordinates": {
+            "latitude": 51.5074,
+            "longitude": -0.1278
+        },
+        "locationName": "Londres, Royaume-Uni",
+        "category": "terrorisme",
+        "summary": "Quatre bombes explosèrent dans le métro et un bus, tuant 52 personnes.",
+        "funFact": "Les attentats eurent lieu le lendemain de l'attribution des JO 2012 à Londres.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_de_Londres_du_7_juillet_2005"
+    },
+    {
+        "id": "int-32",
+        "title": "Attentat de Madrid",
+        "date": "2004-03-11",
+        "coordinates": {
+            "latitude": 40.4168,
+            "longitude": -3.7038
+        },
+        "locationName": "Madrid, Espagne",
+        "category": "terrorisme",
+        "summary": "Des bombes dans des trains de banlieue tuèrent 193 personnes trois jours avant les élections.",
+        "funFact": "Cet attentat provoqua un changement de gouvernement en Espagne.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_du_11_mars_2004_%C3%A0_Madrid"
+    },
+    {
+        "id": "int-33",
+        "title": "Massacre de Columbine",
+        "date": "1999-04-20",
+        "coordinates": {
+            "latitude": 39.6036,
+            "longitude": -105.0749
+        },
+        "locationName": "Columbine, USA",
+        "category": "affaires-criminelles",
+        "summary": "Deux lycéens tuèrent 13 personnes dans leur école avant de se suicider.",
+        "funFact": "Cette tuerie déclencha un débat national sur les armes à feu et le harcèlement scolaire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Fusillade_de_Columbine"
+    },
+    {
+        "id": "int-34",
+        "title": "Séisme de Fukushima",
+        "date": "2011-03-11",
+        "coordinates": {
+            "latitude": 37.4211,
+            "longitude": 141.0328
+        },
+        "locationName": "Fukushima, Japon",
+        "category": "catastrophes",
+        "summary": "Un séisme de magnitude 9.1 causa un tsunami et une catastrophe nucléaire.",
+        "funFact": "Plus de 19 000 personnes périrent, principalement noyées par le tsunami.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Accident_nucl%C3%A9aire_de_Fukushima"
+    },
+    {
+        "id": "int-35",
+        "title": "Effondrement du Rana Plaza",
+        "date": "2013-04-24",
+        "coordinates": {
+            "latitude": 23.8759,
+            "longitude": 90.3795
+        },
+        "locationName": "Dacca, Bangladesh",
+        "category": "catastrophes",
+        "summary": "L'effondrement d'un immeuble d'ateliers textiles tua 1134 ouvriers.",
+        "funFact": "Cette tragédie relança le débat sur les conditions de travail dans la fast-fashion.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Effondrement_du_Rana_Plaza"
+    },
+    {
+        "id": "int-36",
+        "title": "Massacre de Las Vegas",
+        "date": "2017-10-01",
+        "coordinates": {
+            "latitude": 36.0953,
+            "longitude": -115.1718
+        },
+        "locationName": "Las Vegas, USA",
+        "category": "affaires-criminelles",
+        "summary": "Un tireur ouvrit le feu depuis un hôtel sur un festival de musique, tuant 60 personnes.",
+        "funFact": "C'est la fusillade de masse la plus meurtrière de l'histoire moderne des États-Unis.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Fusillade_de_Las_Vegas"
+    },
+    {
+        "id": "int-37",
+        "title": "Massacre de Christchurch",
+        "date": "2019-03-15",
+        "coordinates": {
+            "latitude": -43.5321,
+            "longitude": 172.6362
+        },
+        "locationName": "Christchurch, Nouvelle-Zélande",
+        "category": "terrorisme",
+        "summary": "Un terroriste suprémaciste blanc attaqua deux mosquées, tuant 51 personnes.",
+        "funFact": "La Nouvelle-Zélande interdit les armes semi-automatiques moins d'un mois après.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_de_Christchurch"
+    },
+    {
+        "id": "int-38",
+        "title": "Accident d'avion des Andes",
+        "date": "1972-10-13",
+        "coordinates": {
+            "latitude": -34.7606,
+            "longitude": -70.2922
+        },
+        "locationName": "Andes, Argentine/Chili",
+        "category": "catastrophes",
+        "summary": "Un avion s'écrasa dans les Andes ; les 16 survivants durent recourir au cannibalisme.",
+        "funFact": "Les survivants furent retrouvés 72 jours après le crash.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_571_Fuerza_A%C3%A9rea_Uruguaya"
+    },
+    {
+        "id": "int-39",
+        "title": "Incendie du Triangle Shirtwaist",
+        "date": "1911-03-25",
+        "coordinates": {
+            "latitude": 40.7308,
+            "longitude": -73.9952
+        },
+        "locationName": "New York, USA",
+        "category": "catastrophes",
+        "summary": "L'incendie d'une usine textile tua 146 ouvrières, portes fermées à clé.",
+        "funFact": "Cet incendie conduisit à d'importantes réformes du droit du travail.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_de_l%27usine_Triangle_Shirtwaist"
+    },
+    {
+        "id": "int-40",
+        "title": "Massacre de la Place Tiananmen",
+        "date": "1989-06-04",
+        "coordinates": {
+            "latitude": 39.9054,
+            "longitude": 116.3976
+        },
+        "locationName": "Pékin, Chine",
+        "category": "histoire",
+        "summary": "L'armée chinoise réprima violemment les manifestations pro-démocratie.",
+        "funFact": "Le nombre exact de victimes reste inconnu, estimé entre plusieurs centaines et milliers.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Manifestations_de_la_place_Tian%27anmen"
+    },
+    {
+        "id": "int-41",
+        "title": "Crash du vol Germanwings",
+        "date": "2015-03-24",
+        "coordinates": {
+            "latitude": 44.2811,
+            "longitude": 6.5017
+        },
+        "locationName": "Alpes françaises",
+        "category": "catastrophes",
+        "summary": "Le copilote précipita volontairement l'avion contre une montagne, tuant 150 personnes.",
+        "funFact": "Cet accident conduisit à la règle des deux personnes obligatoires en cockpit.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_9525_Germanwings"
+    },
+    {
+        "id": "int-42",
+        "title": "Attentat d'Oklahoma City",
+        "date": "1995-04-19",
+        "coordinates": {
+            "latitude": 35.4729,
+            "longitude": -97.5191
+        },
+        "locationName": "Oklahoma City, USA",
+        "category": "terrorisme",
+        "summary": "Timothy McVeigh fit exploser un camion piégé devant un immeuble fédéral, tuant 168 personnes.",
+        "funFact": "C'était l'attentat le plus meurtrier aux États-Unis avant le 11 septembre.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_d%27Oklahoma_City"
+    },
+    {
+        "id": "int-43",
+        "title": "Massacre de Port Arthur",
+        "date": "1996-04-28",
+        "coordinates": {
+            "latitude": -43.1454,
+            "longitude": 147.8542
+        },
+        "locationName": "Tasmanie, Australie",
+        "category": "affaires-criminelles",
+        "summary": "Martin Bryant tua 35 personnes dans un site historique.",
+        "funFact": "L'Australie adopta ensuite des lois très strictes sur les armes à feu.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Port_Arthur"
+    },
+    {
+        "id": "int-44",
+        "title": "Naufrage de l'Estonia",
+        "date": "1994-09-28",
+        "coordinates": {
+            "latitude": 59.3776,
+            "longitude": 21.6961
+        },
+        "locationName": "Mer Baltique",
+        "category": "catastrophes",
+        "summary": "Le ferry coula en mer Baltique, tuant 852 personnes.",
+        "funFact": "C'est la pire catastrophe maritime européenne en temps de paix.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Naufrage_de_l%27Estonia"
+    },
+    {
+        "id": "int-45",
+        "title": "Massacre de Jonestown",
+        "date": "1978-11-18",
+        "coordinates": {
+            "latitude": 7.2500,
+            "longitude": -59.0000
+        },
+        "locationName": "Jonestown, Guyana",
+        "category": "affaires-criminelles",
+        "summary": "Le gourou Jim Jones ordonna le suicide collectif de 918 membres de sa secte.",
+        "funFact": "L'expression 'boire le Kool-Aid' provient de cet événement tragique.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Jonestown"
+    },
+    {
+        "id": "int-46",
+        "title": "Crash du Hindenburg",
+        "date": "1937-05-06",
+        "coordinates": {
+            "latitude": 40.0379,
+            "longitude": -74.3233
+        },
+        "locationName": "Lakehurst, USA",
+        "category": "catastrophes",
+        "summary": "Le dirigeable allemand prit feu lors de son atterrissage, tuant 36 personnes.",
+        "funFact": "Cet accident mit fin à l'ère des grands dirigeables.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/LZ_129_Hindenburg"
+    },
+    {
+        "id": "int-47",
+        "title": "Attentat de Munich",
+        "date": "1972-09-05",
+        "coordinates": {
+            "latitude": 48.1746,
+            "longitude": 11.5538
+        },
+        "locationName": "Munich, Allemagne",
+        "category": "terrorisme",
+        "summary": "Des terroristes palestiniens prirent en otage et tuèrent 11 athlètes israéliens aux JO.",
+        "funFact": "Cet attentat changea à jamais la sécurité des événements sportifs mondiaux.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Prise_d%27otages_des_Jeux_olympiques_de_Munich"
+    },
+    {
+        "id": "int-48",
+        "title": "Massacre de My Lai",
+        "date": "1968-03-16",
+        "coordinates": {
+            "latitude": 15.1833,
+            "longitude": 108.8833
+        },
+        "locationName": "My Lai, Viêt Nam",
+        "category": "histoire",
+        "summary": "Des soldats américains massacrèrent entre 347 et 504 civils vietnamiens.",
+        "funFact": "Un seul officier fut condamné et passa moins de 4 ans en résidence surveillée.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_M%E1%BB%B9_Lai"
+    },
+    {
+        "id": "int-49",
+        "title": "Éruption du Mont Saint-Helens",
+        "date": "1980-05-18",
+        "coordinates": {
+            "latitude": 46.1912,
+            "longitude": -122.1944
+        },
+        "locationName": "Washington, USA",
+        "category": "catastrophes",
+        "summary": "L'éruption volcanique tua 57 personnes et dévasta 600 km² de forêt.",
+        "funFact": "Le flanc nord de la montagne s'effondra dans le plus grand glissement de terrain de l'histoire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Saint_Helens"
+    },
+    {
+        "id": "int-50",
+        "title": "Naufrage du Costa Concordia",
+        "date": "2012-01-13",
+        "coordinates": {
+            "latitude": 42.3667,
+            "longitude": 10.9217
+        },
+        "locationName": "Île du Giglio, Italie",
+        "category": "catastrophes",
+        "summary": "Le paquebot s'échoua après une manœuvre imprudente du capitaine, tuant 32 personnes.",
+        "funFact": "Le capitaine Schettino fut surnommé 'Captain Coward' pour avoir quitté le navire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Costa_Concordia"
+    },
+    {
+        "id": "int-51",
+        "title": "Incendie de la Station Nightclub",
+        "date": "2003-02-20",
+        "coordinates": {
+            "latitude": 41.6898,
+            "longitude": -71.5118
+        },
+        "locationName": "Rhode Island, USA",
+        "category": "catastrophes",
+        "summary": "Un incendie provoqué par des feux d'artifice de scène tua 100 personnes dans une discothèque.",
+        "funFact": "Les portes de sortie étaient insuffisantes pour la capacité de la salle.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_nightclub_The_Station"
+    },
+    {
+        "id": "int-52",
+        "title": "Éruption du Vésuve",
+        "date": "0079-08-24",
+        "coordinates": {
+            "latitude": 40.8218,
+            "longitude": 14.4260
+        },
+        "locationName": "Pompéi, Italie",
+        "category": "histoire",
+        "summary": "L'éruption ensevelit les villes de Pompéi et Herculanum sous les cendres, tuant 16 000 personnes.",
+        "funFact": "Les corps furent préservés dans la cendre, permettant de les mouler en plâtre des siècles plus tard.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_V%C3%A9suve_en_79"
+    },
+    {
+        "id": "int-53",
+        "title": "Grand incendie de Londres",
+        "date": "1666-09-02",
+        "coordinates": {
+            "latitude": 51.5095,
+            "longitude": -0.0832
+        },
+        "locationName": "Londres, Royaume-Uni",
+        "category": "histoire",
+        "summary": "Un incendie dévasta 13 200 maisons et 87 églises, laissant 100 000 sans-abri.",
+        "funFact": "Seulement 6 morts furent officiellement enregistrées, mais le bilan réel est probablement bien plus élevé.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Londres"
+    },
+    {
+        "id": "int-54",
+        "title": "Séisme de San Francisco",
+        "date": "1906-04-18",
+        "coordinates": {
+            "latitude": 37.7749,
+            "longitude": -122.4194
+        },
+        "locationName": "San Francisco, USA",
+        "category": "catastrophes",
+        "summary": "Un séisme de magnitude 7.9 et l'incendie qui suivit tuèrent plus de 3000 personnes.",
+        "funFact": "Plus de 80% des destructions furent causées par l'incendie, non le séisme lui-même.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1906_%C3%A0_San_Francisco"
+    },
+    {
+        "id": "int-55",
+        "title": "Tragédie du Heysel",
+        "date": "1985-05-29",
+        "coordinates": {
+            "latitude": 50.8952,
+            "longitude": 4.3358
+        },
+        "locationName": "Bruxelles, Belgique",
+        "category": "catastrophes",
+        "summary": "Une bousculade avant la finale de Coupe d'Europe tua 39 personnes.",
+        "funFact": "Les clubs anglais furent bannis des compétitions européennes pendant 5 ans.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Drame_du_Heysel"
+    },
+    {
+        "id": "int-56",
+        "title": "Catastrophe de Hillsborough",
+        "date": "1989-04-15",
+        "coordinates": {
+            "latitude": 53.4114,
+            "longitude": -1.5006
+        },
+        "locationName": "Sheffield, Royaume-Uni",
+        "category": "catastrophes",
+        "summary": "Une bousculade lors d'un match de football tua 97 supporters de Liverpool.",
+        "funFact": "Il fallut 27 ans pour que la justice reconnaisse les responsabilités de la police.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Drame_de_Hillsborough"
+    },
+    {
+        "id": "int-57",
+        "title": "Attentat de Lockerbie",
+        "date": "1988-12-21",
+        "coordinates": {
+            "latitude": 55.1222,
+            "longitude": -3.3544
+        },
+        "locationName": "Lockerbie, Écosse",
+        "category": "terrorisme",
+        "summary": "Un avion de la Pan Am explosa en vol après un attentat libyen, tuant 270 personnes.",
+        "funFact": "Des débris de l'avion furent retrouvés dans un rayon de 130 km.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_de_Lockerbie"
+    },
+    {
+        "id": "int-58",
+        "title": "Mort de Diana",
+        "date": "1997-08-31",
+        "coordinates": {
+            "latitude": 48.8638,
+            "longitude": 2.3011
+        },
+        "locationName": "Paris, France",
+        "category": "morts-celebres",
+        "summary": "La princesse Diana mourut dans un accident de voiture dans le tunnel de l'Alma.",
+        "funFact": "Plus de 2,5 milliards de personnes regardèrent ses funérailles à la télévision.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Mort_de_Diana_Spencer"
+    },
+    {
+        "id": "int-59",
+        "title": "Assassinat de Martin Luther King",
+        "date": "1968-04-04",
+        "coordinates": {
+            "latitude": 35.1342,
+            "longitude": -90.0553
+        },
+        "locationName": "Memphis, USA",
+        "category": "histoire",
+        "summary": "Le leader des droits civiques fut assassiné sur le balcon de son motel.",
+        "funFact": "Des émeutes éclatèrent dans plus de 100 villes américaines après sa mort.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Assassinat_de_Martin_Luther_King"
+    },
+    {
+        "id": "int-60",
+        "title": "Attentat de Bali",
+        "date": "2002-10-12",
+        "coordinates": {
+            "latitude": -8.7198,
+            "longitude": 115.1699
+        },
+        "locationName": "Kuta, Indonésie",
+        "category": "terrorisme",
+        "summary": "Des bombes dans des discothèques tuèrent 202 personnes, principalement des touristes.",
+        "funFact": "C'est l'acte terroriste le plus meurtrier de l'histoire de l'Indonésie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_de_Bali_de_2002"
+    },
+    {
+        "id": "int-61",
+        "title": "Séisme de Lisbonne",
+        "date": "1755-11-01",
+        "coordinates": {
+            "latitude": 38.7223,
+            "longitude": -9.1393
+        },
+        "locationName": "Lisbonne, Portugal",
+        "category": "histoire",
+        "summary": "Un séisme de magnitude 8.5, suivi d'un tsunami et d'incendies, tua 60 000 personnes.",
+        "funFact": "Cette catastrophe inspira Voltaire à écrire 'Candide' et remit en question l'optimisme philosophique.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1755_%C3%A0_Lisbonne"
+    },
+    {
+        "id": "int-62",
+        "title": "Ouragan Katrina",
+        "date": "2005-08-29",
+        "coordinates": {
+            "latitude": 29.9511,
+            "longitude": -90.0715
+        },
+        "locationName": "Nouvelle-Orléans, USA",
+        "category": "catastrophes",
+        "summary": "L'ouragan et la rupture des digues causèrent 1833 morts et 125 milliards de dollars de dégâts.",
+        "funFact": "80% de la ville fut inondée pendant plusieurs semaines.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Ouragan_Katrina"
+    },
+    {
+        "id": "int-63",
+        "title": "Assassinat d'Abraham Lincoln",
+        "date": "1865-04-14",
+        "coordinates": {
+            "latitude": 38.8967,
+            "longitude": -77.0266
+        },
+        "locationName": "Washington D.C., USA",
+        "category": "histoire",
+        "summary": "Le président Lincoln fut assassiné par John Wilkes Booth au théâtre Ford.",
+        "funFact": "Lincoln fut le premier président américain à être assassiné.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Assassinat_d%27Abraham_Lincoln"
+    },
+    {
+        "id": "int-64",
+        "title": "Crash du Concorde",
+        "date": "2000-07-25",
+        "coordinates": {
+            "latitude": 49.0267,
+            "longitude": 2.5131
+        },
+        "locationName": "Gonesse, France",
+        "category": "catastrophes",
+        "summary": "Le supersonique s'écrasa après le décollage de Roissy, tuant 113 personnes.",
+        "funFact": "Cet accident précipita la fin de l'exploitation du Concorde.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_4590_Air_France"
+    },
+    {
+        "id": "int-65",
+        "title": "Naufrage du Lusitania",
+        "date": "1915-05-07",
+        "coordinates": {
+            "latitude": 51.4333,
+            "longitude": -8.5500
+        },
+        "locationName": "Côte irlandaise",
+        "category": "histoire",
+        "summary": "Le paquebot britannique fut torpillé par un sous-marin allemand, tuant 1198 personnes.",
+        "funFact": "Cet événement contribua à l'entrée des États-Unis dans la Première Guerre mondiale.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/RMS_Lusitania"
+    },
+    {
+        "id": "int-66",
+        "title": "Explosion du vol TWA 800",
+        "date": "1996-07-17",
+        "coordinates": {
+            "latitude": 40.6283,
+            "longitude": -72.6317
+        },
+        "locationName": "Long Island, USA",
+        "category": "catastrophes",
+        "summary": "Un Boeing 747 explosa en vol peu après le décollage de New York, tuant 230 personnes.",
+        "funFact": "L'enquête conclut à un court-circuit dans le réservoir central, malgré des théories du complot persistantes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_800_TWA"
+    },
+    {
+        "id": "int-67",
+        "title": "Bousculade de La Mecque",
+        "date": "2015-09-24",
+        "coordinates": {
+            "latitude": 21.4225,
+            "longitude": 39.8262
+        },
+        "locationName": "Mina, Arabie Saoudite",
+        "category": "catastrophes",
+        "summary": "Une bousculade lors du pèlerinage tua plus de 2400 personnes selon certaines estimations.",
+        "funFact": "C'est la bousculade la plus meurtrière de l'histoire du Hajj.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Bousculade_de_Mina_en_2015"
+    },
+    {
+        "id": "int-68",
+        "title": "Effondrement du pont de Gênes",
+        "date": "2018-08-14",
+        "coordinates": {
+            "latitude": 44.4265,
+            "longitude": 8.8894
+        },
+        "locationName": "Gênes, Italie",
+        "category": "catastrophes",
+        "summary": "L'effondrement du pont Morandi tua 43 personnes.",
+        "funFact": "Le pont avait été construit par un ingénieur controversé pour ses structures sous-dimensionnées.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Effondrement_du_viaduc_de_Polcevera"
+    },
+    {
+        "id": "int-69",
+        "title": "Massacre de Sandy Hook",
+        "date": "2012-12-14",
+        "coordinates": {
+            "latitude": 41.4185,
+            "longitude": -73.2787
+        },
+        "locationName": "Newtown, USA",
+        "category": "affaires-criminelles",
+        "summary": "Un tireur tua 20 enfants et 6 adultes dans une école primaire.",
+        "funFact": "Les victimes avaient entre 6 et 7 ans, renouvelant le débat sur les armes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Fusillade_de_l%27%C3%A9cole_primaire_de_Sandy_Hook"
+    },
+    {
+        "id": "int-70",
+        "title": "Attentat de Manchester Arena",
+        "date": "2017-05-22",
+        "coordinates": {
+            "latitude": 53.4877,
+            "longitude": -2.2432
+        },
+        "locationName": "Manchester, Royaume-Uni",
+        "category": "terrorisme",
+        "summary": "Un kamikaze se fit exploser à la sortie d'un concert d'Ariana Grande, tuant 22 personnes.",
+        "funFact": "La plus jeune victime avait 8 ans.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_de_Manchester_Arena"
+    },
+    {
+        "id": "int-71",
+        "title": "Crash du vol EgyptAir 990",
+        "date": "1999-10-31",
+        "coordinates": {
+            "latitude": 40.3500,
+            "longitude": -70.0000
+        },
+        "locationName": "Océan Atlantique",
+        "category": "mysteres",
+        "summary": "L'avion s'écrasa mystérieusement dans l'Atlantique, tuant 217 personnes.",
+        "funFact": "Le copilote aurait répété 'Je m'en remets à Dieu' avant le crash.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_990_EgyptAir"
+    },
+    {
+        "id": "int-72",
+        "title": "Massacre de Dunblane",
+        "date": "1996-03-13",
+        "coordinates": {
+            "latitude": 56.1833,
+            "longitude": -3.9667
+        },
+        "locationName": "Dunblane, Écosse",
+        "category": "affaires-criminelles",
+        "summary": "Un tireur tua 16 enfants et leur institutrice dans une école primaire.",
+        "funFact": "Le Royaume-Uni interdit la plupart des armes de poing après cette tragédie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Dunblane"
+    },
+    {
+        "id": "int-73",
+        "title": "Éruption du Krakatoa",
+        "date": "1883-08-27",
+        "coordinates": {
+            "latitude": -6.1021,
+            "longitude": 105.4230
+        },
+        "locationName": "Détroit de la Sonde, Indonésie",
+        "category": "catastrophes",
+        "summary": "L'éruption volcanique et le tsunami associé tuèrent plus de 36 000 personnes.",
+        "funFact": "L'explosion fut entendue à plus de 4800 km et fit le tour de la Terre 4 fois.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_Krakatoa_en_1883"
+    },
+    {
+        "id": "int-74",
+        "title": "Incendie du Bazar de la Charité",
+        "date": "1897-05-04",
+        "coordinates": {
+            "latitude": 48.8649,
+            "longitude": 2.3134
+        },
+        "locationName": "Paris, France",
+        "category": "histoire",
+        "summary": "Un incendie lors d'une vente de charité tua 126 personnes, principalement des aristocrates.",
+        "funFact": "La duchesse d'Alençon, sœur de l'impératrice Sissi, périt dans l'incendie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_Bazar_de_la_Charit%C3%A9"
+    },
+    {
+        "id": "int-75",
+        "title": "Attaque de Pearl Harbor",
+        "date": "1941-12-07",
+        "coordinates": {
+            "latitude": 21.3649,
+            "longitude": -157.9762
+        },
+        "locationName": "Hawaï, USA",
+        "category": "histoire",
+        "summary": "L'attaque japonaise sur la base navale américaine tua 2403 personnes.",
+        "funFact": "Cette attaque provoqua l'entrée des États-Unis dans la Seconde Guerre mondiale.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+    },
+    {
+        "id": "int-76",
+        "title": "Explosion de Halifax",
+        "date": "1917-12-06",
+        "coordinates": {
+            "latitude": 44.6488,
+            "longitude": -63.5752
+        },
+        "locationName": "Halifax, Canada",
+        "category": "catastrophes",
+        "summary": "La collision de deux navires déclencha la plus grande explosion artificielle avant Hiroshima.",
+        "funFact": "2000 personnes moururent et 9000 furent blessées dans un rayon de 2 km.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Explosion_de_Halifax"
+    },
+    {
+        "id": "int-77",
+        "title": "Siège de Waco",
+        "date": "1993-04-19",
+        "coordinates": {
+            "latitude": 31.5493,
+            "longitude": -96.9891
+        },
+        "locationName": "Waco, USA",
+        "category": "affaires-criminelles",
+        "summary": "L'assaut du FBI contre la secte des Davidiens se termina par un incendie tuant 76 personnes.",
+        "funFact": "Timothy McVeigh cita Waco comme motivation pour l'attentat d'Oklahoma City.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Waco"
+    },
+    {
+        "id": "int-78",
+        "title": "Catastrophe du Tenerife",
+        "date": "1977-03-27",
+        "coordinates": {
+            "latitude": 28.4827,
+            "longitude": -16.3415
+        },
+        "locationName": "Ténérife, Espagne",
+        "category": "catastrophes",
+        "summary": "La collision de deux Boeing 747 sur la piste tua 583 personnes.",
+        "funFact": "C'est l'accident aérien le plus meurtrier de l'histoire.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Collision_de_T%C3%A9n%C3%A9rife"
+    },
+    {
+        "id": "int-79",
+        "title": "Assassinat de Gandhi",
+        "date": "1948-01-30",
+        "coordinates": {
+            "latitude": 28.6013,
+            "longitude": 77.2093
+        },
+        "locationName": "New Delhi, Inde",
+        "category": "histoire",
+        "summary": "Le Mahatma Gandhi fut assassiné par un extrémiste hindou.",
+        "funFact": "Ses derniers mots furent 'Hey Ram' (Oh Dieu).",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Assassinat_de_Gandhi"
+    },
+    {
+        "id": "int-80",
+        "title": "Séisme de Tangshan",
+        "date": "1976-07-28",
+        "coordinates": {
+            "latitude": 39.6333,
+            "longitude": 118.1833
+        },
+        "locationName": "Tangshan, Chine",
+        "category": "catastrophes",
+        "summary": "Un séisme de magnitude 7.5 tua officiellement 242 000 personnes, probablement beaucoup plus.",
+        "funFact": "La ville industrielle fut presque entièrement détruite en 23 secondes.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1976_%C3%A0_Tangshan"
+    },
+    {
+        "id": "int-81",
+        "title": "Massacre de Beslan",
+        "date": "2004-09-01",
+        "coordinates": {
+            "latitude": 43.1851,
+            "longitude": 44.5389
+        },
+        "locationName": "Beslan, Russie",
+        "category": "terrorisme",
+        "summary": "Des terroristes tchétchènes prirent en otage une école, causant la mort de 334 personnes dont 186 enfants.",
+        "funFact": "Le siège dura trois jours dans des conditions brutales.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Prise_d%27otages_de_Beslan"
+    },
+    {
+        "id": "int-82",
+        "title": "Chute du Mur de Berlin",
+        "date": "1989-11-09",
+        "coordinates": {
+            "latitude": 52.5163,
+            "longitude": 13.3777
+        },
+        "locationName": "Berlin, Allemagne",
+        "category": "histoire",
+        "summary": "La chute symbolique du Mur marqua la fin de la Guerre froide.",
+        "funFact": "Le mur fut ouvert par erreur suite à un malentendu lors d'une conférence de presse.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Chute_du_mur_de_Berlin"
+    },
+    {
+        "id": "int-83",
+        "title": "Incendie de la Grenfell Tower",
+        "date": "2017-06-14",
+        "coordinates": {
+            "latitude": 51.5122,
+            "longitude": -0.1915
+        },
+        "locationName": "Londres, Royaume-Uni",
+        "category": "catastrophes",
+        "summary": "Un incendie dévasta une tour d'habitation sociale, tuant 72 personnes.",
+        "funFact": "Le revêtement inflammable de la façade avait été installé lors d'une rénovation récente.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_de_la_Grenfell_Tower"
+    },
+    {
+        "id": "int-84",
+        "title": "Crash du vol ValuJet 592",
+        "date": "1996-05-11",
+        "coordinates": {
+            "latitude": 25.7890,
+            "longitude": -80.5000
+        },
+        "locationName": "Everglades, USA",
+        "category": "catastrophes",
+        "summary": "L'avion s'écrasa dans les Everglades à cause de générateurs d'oxygène mal emballés.",
+        "funFact": "L'épave sombra dans la boue, rendant la récupération presque impossible.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_592_ValuJet"
+    },
+    {
+        "id": "int-85",
+        "title": "Émeutes de Los Angeles",
+        "date": "1992-04-29",
+        "coordinates": {
+            "latitude": 34.0522,
+            "longitude": -118.2437
+        },
+        "locationName": "Los Angeles, USA",
+        "category": "histoire",
+        "summary": "L'acquittement des policiers ayant battu Rodney King déclencha des émeutes qui firent 63 morts.",
+        "funFact": "Plus d'un milliard de dollars de dégâts furent causés en six jours.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/%C3%89meutes_de_1992_%C3%A0_Los_Angeles"
+    },
+    {
+        "id": "int-86",
+        "title": "Typhon Haiyan",
+        "date": "2013-11-08",
+        "coordinates": {
+            "latitude": 11.2543,
+            "longitude": 125.0020
+        },
+        "locationName": "Tacloban, Philippines",
+        "category": "catastrophes",
+        "summary": "L'un des plus puissants cyclones jamais enregistrés tua plus de 6300 personnes.",
+        "funFact": "Les vents dépassèrent 315 km/h, générant des vagues de 5 mètres.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Typhon_Haiyan"
+    },
+    {
+        "id": "int-87",
+        "title": "Assassinat de Rabin",
+        "date": "1995-11-04",
+        "coordinates": {
+            "latitude": 32.0733,
+            "longitude": 34.7826
+        },
+        "locationName": "Tel Aviv, Israël",
+        "category": "histoire",
+        "summary": "Le Premier ministre israélien fut assassiné par un extrémiste juif opposé aux accords de paix.",
+        "funFact": "Rabin venait de chanter 'Le Chant de la Paix' lors d'un rassemblement.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Assassinat_de_Yitzhak_Rabin"
+    },
+    {
+        "id": "int-88",
+        "title": "Massacre de Virginia Tech",
+        "date": "2007-04-16",
+        "coordinates": {
+            "latitude": 37.2296,
+            "longitude": -80.4139
+        },
+        "locationName": "Blacksburg, USA",
+        "category": "affaires-criminelles",
+        "summary": "Un étudiant tua 32 personnes sur le campus universitaire avant de se suicider.",
+        "funFact": "C'était la fusillade la plus meurtrière dans une école américaine jusqu'à Sandy Hook.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Fusillade_de_Virginia_Tech"
+    },
+    {
+        "id": "int-89",
+        "title": "Naufrage du Sewol",
+        "date": "2014-04-16",
+        "coordinates": {
+            "latitude": 34.1618,
+            "longitude": 125.9575
+        },
+        "locationName": "Corée du Sud",
+        "category": "catastrophes",
+        "summary": "Le ferry coula avec 304 victimes, principalement des lycéens en voyage scolaire.",
+        "funFact": "Le capitaine ordonna aux passagers de rester dans leurs cabines tandis qu'il fuyait.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Naufrage_du_Sewol"
+    },
+    {
+        "id": "int-90",
+        "title": "Cyclone de Bhola",
+        "date": "1970-11-12",
+        "coordinates": {
+            "latitude": 22.2867,
+            "longitude": 91.0000
+        },
+        "locationName": "Bangladesh",
+        "category": "catastrophes",
+        "summary": "Le cyclone tropical le plus meurtrier de l'histoire tua entre 300 000 et 500 000 personnes.",
+        "funFact": "Cette catastrophe contribua à l'indépendance du Bangladesh.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Cyclone_de_Bhola"
+    },
+    {
+        "id": "int-91",
+        "title": "Explosion de Texas City",
+        "date": "1947-04-16",
+        "coordinates": {
+            "latitude": 29.3838,
+            "longitude": -94.9027
+        },
+        "locationName": "Texas City, USA",
+        "category": "catastrophes",
+        "summary": "L'explosion d'un cargo chargé de nitrate d'ammonium tua près de 600 personnes.",
+        "funFact": "Les deux explosions principales furent ressenties à plus de 250 km.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Explosion_de_Texas_City"
+    },
+    {
+        "id": "int-92",
+        "title": "Massacre de Katyń",
+        "date": "1940-04-03",
+        "coordinates": {
+            "latitude": 54.7686,
+            "longitude": 31.7886
+        },
+        "locationName": "Katyń, Russie",
+        "category": "histoire",
+        "summary": "Le NKVD soviétique exécuta environ 22 000 officiers polonais prisonniers de guerre.",
+        "funFact": "L'URSS nia le massacre pendant 50 ans, l'attribuant aux nazis.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Massacre_de_Katy%C5%84"
+    },
+    {
+        "id": "int-93",
+        "title": "Attentat de Bologne",
+        "date": "1980-08-02",
+        "coordinates": {
+            "latitude": 44.5058,
+            "longitude": 11.3426
+        },
+        "locationName": "Bologne, Italie",
+        "category": "terrorisme",
+        "summary": "Une bombe explosa dans la gare centrale, tuant 85 personnes.",
+        "funFact": "C'est l'attentat le plus meurtrier de l'histoire de l'Italie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_de_la_gare_de_Bologne"
+    },
+    {
+        "id": "int-94",
+        "title": "Tremblement de terre du Sichuan",
+        "date": "2008-05-12",
+        "coordinates": {
+            "latitude": 31.0214,
+            "longitude": 103.3678
+        },
+        "locationName": "Sichuan, Chine",
+        "category": "catastrophes",
+        "summary": "Un séisme de magnitude 7.9 tua près de 70 000 personnes.",
+        "funFact": "Plus de 5000 écoliers moururent dans l'effondrement d'écoles mal construites.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2008_au_Sichuan"
+    },
+    {
+        "id": "int-95",
+        "title": "Explosion d'Oppau",
+        "date": "1921-09-21",
+        "coordinates": {
+            "latitude": 49.5127,
+            "longitude": 8.4103
+        },
+        "locationName": "Oppau, Allemagne",
+        "category": "catastrophes",
+        "summary": "L'explosion d'un silo de fertilisant tua plus de 500 personnes.",
+        "funFact": "L'explosion créa un cratère de 125 mètres de diamètre.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Explosion_d%27Oppau"
+    },
+    {
+        "id": "int-96",
+        "title": "Attentat du métro de Tokyo",
+        "date": "1995-03-20",
+        "coordinates": {
+            "latitude": 35.6762,
+            "longitude": 139.6503
+        },
+        "locationName": "Tokyo, Japon",
+        "category": "terrorisme",
+        "summary": "La secte Aum répandit du gaz sarin dans le métro, tuant 13 personnes et en blessant 6000.",
+        "funFact": "C'est la première utilisation d'armes chimiques par des terroristes civils.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentat_au_gaz_sarin_dans_le_m%C3%A9tro_de_Tokyo"
+    },
+    {
+        "id": "int-97",
+        "title": "Incendie du Cocoanut Grove",
+        "date": "1942-11-28",
+        "coordinates": {
+            "latitude": 42.3509,
+            "longitude": -71.0663
+        },
+        "locationName": "Boston, USA",
+        "category": "catastrophes",
+        "summary": "L'incendie d'une boîte de nuit tua 492 personnes en quelques minutes.",
+        "funFact": "Cet incendie conduisit aux normes modernes de sécurité incendie.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Incendie_du_Cocoanut_Grove"
+    },
+    {
+        "id": "int-98",
+        "title": "Naufrage du Wilhelm Gustloff",
+        "date": "1945-01-30",
+        "coordinates": {
+            "latitude": 55.0667,
+            "longitude": 17.4167
+        },
+        "locationName": "Mer Baltique",
+        "category": "histoire",
+        "summary": "Le navire torpillé par un sous-marin soviétique causa environ 9000 morts.",
+        "funFact": "C'est le naufrage le plus meurtrier de l'histoire maritime.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Wilhelm_Gustloff_(navire)"
+    },
+    {
+        "id": "int-99",
+        "title": "Crash du vol Japan Airlines 123",
+        "date": "1985-08-12",
+        "coordinates": {
+            "latitude": 36.0000,
+            "longitude": 138.6833
+        },
+        "locationName": "Mont Osutaka, Japon",
+        "category": "catastrophes",
+        "summary": "Le Boeing 747 s'écrasa dans les montagnes japonaises, tuant 520 personnes.",
+        "funFact": "C'est l'accident d'avion le plus meurtrier impliquant un seul appareil.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Vol_123_Japan_Airlines"
+    },
+    {
+        "id": "int-100",
+        "title": "Attentat de l'ambassade américaine en Kenya",
+        "date": "1998-08-07",
+        "coordinates": {
+            "latitude": -1.2921,
+            "longitude": 36.8219
+        },
+        "locationName": "Nairobi, Kenya",
+        "category": "terrorisme",
+        "summary": "Des attentats simultanés contre les ambassades US au Kenya et Tanzanie tuèrent 224 personnes.",
+        "funFact": "Ces attaques marquèrent l'émergence d'Al-Qaïda comme menace mondiale.",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Attentats_des_ambassades_am%C3%A9ricaines_en_Afrique_de_1998"
     }
 ]
