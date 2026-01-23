@@ -8,9 +8,10 @@ import { Timeline } from './components/Timeline';
 import { StatsPanel } from './components/StatsPanel';
 import { Onboarding } from './components/Onboarding';
 import { FilterPanel } from './components/FilterPanel';
+import { SuggestionForm } from './components/SuggestionForm';
 import { useStore } from './store/useStore';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
-import { Search } from 'lucide-react';
+import { Search, Plus } from 'lucide-react';
 import gsap from 'gsap';
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
   const selectEvent = useStore(state => state.selectEvent);
   const [isMobile, setIsMobile] = useState(false);
   const [showMobileSearch, setShowMobileSearch] = useState(false);
+  const [showSuggestionForm, setShowSuggestionForm] = useState(false);
 
   // Keyboard shortcuts
   useKeyboardShortcuts();
@@ -217,6 +219,32 @@ function App() {
         <StatsPanel />
         <Onboarding />
         <FilterPanel />
+        <SuggestionForm isOpen={showSuggestionForm} onClose={() => setShowSuggestionForm(false)} />
+
+        {/* Suggest Button */}
+        <button
+          onClick={() => setShowSuggestionForm(true)}
+          style={{
+            position: 'fixed',
+            bottom: isMobile ? '140px' : '100px',
+            left: isMobile ? '16px' : '24px',
+            zIndex: 45,
+            display: 'flex',
+            alignItems: 'center',
+            gap: '8px',
+            padding: '10px 16px',
+            backgroundColor: 'rgba(139, 0, 0, 0.9)',
+            border: '1px solid rgba(139, 0, 0, 0.5)',
+            borderRadius: '8px',
+            color: '#e0e0e0',
+            fontSize: '0.85rem',
+            cursor: 'pointer',
+            backdropFilter: 'blur(8px)'
+          }}
+        >
+          <Plus size={16} />
+          {!isMobile && 'Suggérer'}
+        </button>
 
         {/* Header */}
         <header style={{
