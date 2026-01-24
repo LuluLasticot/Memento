@@ -4,12 +4,23 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
+@theme {
   --color-void: #050505;
   --color-blood: #4a0404;
   --color-crimson: #8b0000;
+  --color-off-white: #e0e0e0;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
   background-color: var(--color-void);
-  color: #e0e0e0;
+  color: var(--color-off-white);
 }
 
 * {
