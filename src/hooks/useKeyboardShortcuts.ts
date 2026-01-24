@@ -6,7 +6,6 @@ export function useKeyboardShortcuts() {
     const events = useStore(state => state.events);
     const activeCategories = useStore(state => state.activeCategories);
     const timelineRange = useStore(state => state.timelineRange);
-    const regionFilter = useStore(state => state.regionFilter);
     const searchQuery = useStore(state => state.searchQuery);
 
     // Memoize filtered events to prevent infinite loops
