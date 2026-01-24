@@ -1,8 +1,13 @@
 import { create } from 'zustand';
 import type { DarkEvent, EventCategory, Region } from '../types';
 import { REGIONS } from '../types';
-import eventsData from '../data/events.json';
 import { CATEGORIES } from '../config/categories';
+import { db } from '../config/firebase';
+import { collection, getDocs } from 'firebase/firestore';
+
+// Initial constants
+const DEFAULT_MIN_YEAR = 1000;
+const DEFAULT_MAX_YEAR = 2024;
 
 // Initial map view state for France
 export const INITIAL_VIEW = {
@@ -13,14 +18,10 @@ export const INITIAL_VIEW = {
     bearing: 0
 };
 
-// Get min/max years from events
-const allEvents = eventsData as unknown as DarkEvent[];
-const eventYears = allEvents.map(e => new Date(e.date).getFullYear());
-const MIN_YEAR = Math.min(...eventYears);
-const MAX_YEAR = Math.max(...eventYears);
-
 interface AppState {
     events: DarkEvent[];
+    loading: boolean;
+    error: string | null;
     selectedEvent: DarkEvent | null;
     isIntroComplete: boolean;
     shouldResetView: boolean;
@@ -29,6 +30,7 @@ interface AppState {
     regionFilter: Region;
     searchQuery: string;
 
+    fetchEvents: () => Promise<void>;
     selectEvent: (event: DarkEvent | null) => void;
     setIntroComplete: (completed: boolean) => void;
     resetMapView: () => void;
@@ -43,15 +45,47 @@ interface AppState {
 // Initialize with all categories active
 const allCategoryIds = new Set(CATEGORIES.map(c => c.id)) as Set<EventCategory>;
 
-export const useStore = create<AppState>((set) => ({
-    events: allEvents,
+export const useStore = create<AppState>((set, get) => ({
+    events: [],
+    loading: false,
+    error: null,
     selectedEvent: null,
     isIntroComplete: false,
     shouldResetView: false,
     activeCategories: allCategoryIds,
-    timelineRange: [MIN_YEAR, MAX_YEAR],
+    timelineRange: [DEFAULT_MIN_YEAR, DEFAULT_MAX_YEAR],
     regionFilter: 'all',
     searchQuery: '',
+
+    fetchEvents: async () => {
+        if (!db) {
+            set({ error: 'Firebase not initialized', loading: false });
+            return;
+        }
+
+        set({ loading: true, error: null });
+        try {
+            const querySnapshot = await getDocs(collection(db, 'events'));
+            const events: DarkEvent[] = [];
+            querySnapshot.forEach((doc) => {
+                events.push(doc.data() as DarkEvent);
+            });
+
+            // Calculate min/max years dynamically
+            const eventYears = events.map(e => new Date(e.date).getFullYear());
+            const minYear = eventYears.length ? Math.min(...eventYears) : DEFAULT_MIN_YEAR;
+            const maxYear = eventYears.length ? Math.max(...eventYears) : DEFAULT_MAX_YEAR;
+
+            set({
+                events,
+                loading: false,
+                timelineRange: [minYear, maxYear]
+            });
+        } catch (error: any) {
+            console.error('Error fetching events:', error);
+            set({ error: error.message, loading: false });
+        }
+    },
 
     selectEvent: (event) => set({ selectedEvent: event }),
     setIntroComplete: (completed) => set({ isIntroComplete: completed }),
@@ -115,4 +149,3 @@ export const selectFilteredEvents = (state: AppState): DarkEvent[] => {
         return true;
     });
 };
-

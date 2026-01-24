@@ -1,5 +1,6 @@
 import { initializeApp, type FirebaseApp } from 'firebase/app';
 import { getFirestore, collection, addDoc, serverTimestamp, type Firestore } from 'firebase/firestore';
+import { getAuth, type Auth } from 'firebase/auth';
 
 // Firebase configuration - Replace with your project config
 const firebaseConfig = {
@@ -14,6 +15,7 @@ const firebaseConfig = {
 // Initialize Firebase only if config is valid (apiKey is required)
 let app: FirebaseApp | null = null;
 let db: Firestore | null = null;
+let auth: Auth | null = null;
 
 const isConfigValid = firebaseConfig.apiKey && firebaseConfig.projectId;
 
@@ -21,6 +23,7 @@ if (isConfigValid) {
     try {
         app = initializeApp(firebaseConfig);
         db = getFirestore(app);
+        auth = getAuth(app);
     } catch (error) {
         console.warn('Firebase initialization failed:', error);
     }
@@ -62,4 +65,4 @@ export async function submitSuggestion(suggestion: Omit<EventSuggestion, 'status
     }
 }
 
-export { db };
+export { db, auth };
