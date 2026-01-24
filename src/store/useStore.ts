@@ -45,7 +45,7 @@ interface AppState {
 // Initialize with all categories active
 const allCategoryIds = new Set(CATEGORIES.map(c => c.id)) as Set<EventCategory>;
 
-export const useStore = create<AppState>((set, get) => ({
+export const useStore = create<AppState>((set) => ({
     events: [],
     loading: false,
     error: null,

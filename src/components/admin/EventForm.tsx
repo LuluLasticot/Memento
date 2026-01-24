@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import type { DarkEvent, EventCategory } from '../../types';
+import type { DarkEvent } from '../../types';
 import { CATEGORIES } from '../../config/categories';
 import { Save, X, ExternalLink, Edit2, Plus } from 'lucide-react';
 
