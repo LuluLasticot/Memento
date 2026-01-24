@@ -1,15 +1,35 @@
-import { useEffect, useCallback } from 'react';
-import { useStore, selectFilteredEvents } from '../store/useStore';
+import { useEffect, useCallback, useMemo } from 'react';
+import { useStore } from '../store/useStore';
 
 export function useKeyboardShortcuts() {
-    const { selectedEvent, selectEvent } = useStore();
-    const filteredEvents = useStore(selectFilteredEvents);
+    const selectedEvent = useStore(state => state.selectedEvent);
+    const events = useStore(state => state.events);
+    const activeCategories = useStore(state => state.activeCategories);
+    const timelineRange = useStore(state => state.timelineRange);
+    const regionFilter = useStore(state => state.regionFilter);
+    const searchQuery = useStore(state => state.searchQuery);
+
+    // Memoize filtered events to prevent infinite loops
+    const filteredEvents = useMemo(() => {
+        const query = searchQuery.toLowerCase().trim();
+        return events.filter(e => {
+            const year = new Date(e.date).getFullYear();
+            if (!activeCategories.has(e.category)) return false;
+            if (year < timelineRange[0] || year > timelineRange[1]) return false;
+            if (query) {
+                const searchText = `${e.title} ${e.locationName} ${e.summary}`.toLowerCase();
+                if (!searchText.includes(query)) return false;
+            }
+            return true;
+        });
+    }, [events, activeCategories, timelineRange, searchQuery]);
 
     const navigateEvent = useCallback((direction: 'next' | 'prev') => {
         if (filteredEvents.length === 0) return;
 
+        const selectEvent = useStore.getState().selectEvent;
+
         if (!selectedEvent) {
-            // Select first event if none selected
             selectEvent(filteredEvents[0]);
             return;
         }
@@ -28,15 +48,14 @@ export function useKeyboardShortcuts() {
         }
 
         selectEvent(filteredEvents[newIndex]);
-    }, [selectedEvent, filteredEvents, selectEvent]);
+    }, [selectedEvent, filteredEvents]);
 
     const closeEvent = useCallback(() => {
-        selectEvent(null);
-    }, [selectEvent]);
+        useStore.getState().selectEvent(null);
+    }, []);
 
     useEffect(() => {
         const handleKeyDown = (e: KeyboardEvent) => {
-            // Ignore if user is typing in an input
             if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
                 return;
             }

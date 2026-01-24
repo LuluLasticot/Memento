@@ -19,7 +19,6 @@ function App() {
   const setIntroComplete = useStore(state => state.setIntroComplete);
   const events = useStore(state => state.events);
   const activeCategories = useStore(state => state.activeCategories);
-  const selectEvent = useStore(state => state.selectEvent);
   const [isMobile, setIsMobile] = useState(false);
   const [showMobileSearch, setShowMobileSearch] = useState(false);
   const [showSuggestionForm, setShowSuggestionForm] = useState(false);
@@ -27,19 +26,19 @@ function App() {
   // Keyboard shortcuts
   useKeyboardShortcuts();
 
-  // Parse URL for event ID on load
+  // Parse URL for event ID on load (run only once)
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const eventId = params.get('event');
     if (eventId) {
-      const event = events.find(e => e.id === eventId);
+      const allEvents = useStore.getState().events;
+      const event = allEvents.find(e => e.id === eventId);
       if (event) {
-        selectEvent(event);
-        // Skip intro if coming from shared link
-        setIntroComplete(true);
+        useStore.getState().selectEvent(event);
+        useStore.getState().setIntroComplete(true);
       }
     }
-  }, [events, selectEvent, setIntroComplete]);
+  }, []);
 
   useEffect(() => {
     const checkMobile = () => setIsMobile(window.innerWidth < 768);
