@@ -1,16 +1,31 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Events: Public Read, Auth Write
+    function isLucas() {
+      return request.auth != null && request.auth.uid == 'AOJaQm7diATUgB7Xs5ou1PvkT2c2';
+    }
+    function str(v, max) { return v is string && v.size() <= max; }
+
     match /events/{event} {
       allow read: if true;
-      allow write: if request.auth != null;
+      allow write: if isLucas();
     }
-    
-    // Suggestions: Public Create, Auth Manage
+
+    // Suggestions : n'importe qui peut en proposer une, avec des champs et des tailles contrôlés.
     match /suggestions/{suggestion} {
-      allow create: if true;
-      allow read, update, delete: if request.auth != null;
+      allow create: if request.resource.data.keys().hasOnly(
+            ['title','date','location','category','summary','funFact','sourceUrl','submitterEmail','status','createdAt'])
+        && str(request.resource.data.title, 200)
+        && str(request.resource.data.date, 40)
+        && str(request.resource.data.location, 200)
+        && str(request.resource.data.category, 60)
+        && str(request.resource.data.summary, 2000)
+        && str(request.resource.data.get('funFact', ''), 1000)
+        && str(request.resource.data.get('sourceUrl', ''), 500)
+        && str(request.resource.data.get('submitterEmail', ''), 200)
+        && request.resource.data.status == 'pending'
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if isLucas();
     }
   }
 }
